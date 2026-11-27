@@ -15,9 +15,13 @@ jobs:
           python-version: "3.12"
       - run: pip install -q eccodes cfgrib xarray numpy || true
       - run: python ${{ inputs.script }}
+        timeout-minutes: 50
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: sortie
-          path: out/
+          path: |
+            out/
+            site/data/validation.json
+            scripts/model_params.json
           if-no-files-found: ignore
