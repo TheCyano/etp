@@ -13,12 +13,15 @@ Site gratuit qui affiche l'**évapotranspiration (ETP)** quotidienne de chaque s
 
 ## Fiabilité des valeurs
 
-| Niveau | Signification |
-|---|---|
-| Mesure Météo-France | ETP publiée par Météo-France |
-| Calcul FAO-56 | calcul complet (température, humidité, vent et rayonnement mesurés ; au plus le vent ou l'humidité estimés) |
-| Estimation approximative (≈) | la station ne mesure que la température et la pluie : l'ETP est estimée par la méthode de secours FAO-56, précision d'environ ±25 % |
-| Donnée ancienne | dernière valeur de plus de 3 jours : affichée avec sa date et jamais proposée comme station voisine |
+| Niveau | Comment c'est obtenu | Erreur moyenne mesurée |
+|---|---|---|
+| Mesure Météo-France | ETP publiée par Météo-France | référence |
+| Calcul complet | la station mesure tout : notre calcul FAO-56 | 0,03 mm (vérifié sur 16 stations, 2022-2026) |
+| Calcul station + modèles | température de la station + rayonnement, humidité et vent de 5 modèles météo, corrigés chaque jour par l'erreur constatée aux stations Météo-France voisines | ±0,69 mm (60 derniers jours) |
+| Modèle seul | pas de mesure à la station : modèles + correction par les voisins | ±0,76 mm |
+| Estimation approximative (≈) | secours si aucun modèle n'est joignable : température seule | ±0,95 mm |
+
+Chaque jour, le robot recalcule ces erreurs aux stations Météo-France (en faisant comme si elles ne mesuraient que la température, et sans utiliser la station testée pour se corriger), puis applique la meilleure méthode. AROME Outre-Mer (2,5 km) est collecté chaque jour dans `site/data/arome/`. Il sera mis en concurrence automatiquement dès qu'il aura 20 jours d'historique. Le banc d'essai complet (`scripts/validate.py`, plusieurs années) tourne chaque mois et règle la correction par les voisins.
 
 ## Appli Android
 

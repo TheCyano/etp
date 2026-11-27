@@ -2,6 +2,7 @@ name: Banc d'essai mensuel des méthodes
 on:
   schedule:
     - cron: "11 1 2 * *"   # le 2 de chaque mois
+    - cron: "11 21 27 11 *" # premier passage complet (nuit du 27 au 28 novembre, quota Open-Meteo renouvelé)
   workflow_dispatch:
 permissions:
   contents: write
