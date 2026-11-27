@@ -1,0 +1,23 @@
+name: Sonde des sources (manuel)
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Script à lancer"
+        default: "tools/probe.py"
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q eccodes cfgrib xarray numpy || true
+      - run: python ${{ inputs.script }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sortie
+          path: out/
+          if-no-files-found: ignore
