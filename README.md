@@ -11,6 +11,21 @@ Site gratuit qui affiche l'**évapotranspiration (ETP)** quotidienne de chaque s
 - Si Météo-France publie l'ETP d'une station (colonne `ETPMON` ou `ETPGRILLE`), elle est affichée telle quelle.
 - Sinon, le robot la **calcule** avec la méthode FAO-56 Penman-Monteith (`scripts/etp.py`). Ce calcul est vérifié sur les exemples officiels du bulletin FAO 56 (`tests/test_etp.py`). Si une mesure manque (humidité, vent ou rayonnement), elle est estimée selon la FAO-56 et la valeur est marquée « estimée ».
 
+## Fiabilité des valeurs
+
+| Niveau | Signification |
+|---|---|
+| Mesure Météo-France | ETP publiée par Météo-France |
+| Calcul FAO-56 | calcul complet (température, humidité, vent et rayonnement mesurés ; au plus le vent ou l'humidité estimés) |
+| Estimation approximative (≈) | la station ne mesure que la température et la pluie : l'ETP est estimée par la méthode de secours FAO-56, précision d'environ ±25 % |
+| Donnée ancienne | dernière valeur de plus de 3 jours : affichée avec sa date et jamais proposée comme station voisine |
+
+## Appli Android
+
+Le site est une appli installable (PWA) : sur Android, Chrome propose « Installer l'application ». Elle a sa propre icône, s'ouvre en plein écran et fonctionne hors ligne avec les dernières données reçues.
+
+Pour obtenir un vrai fichier APK, ou un AAB pour le Play Store, aller sur [pwabuilder.com](https://www.pwabuilder.com), coller l'adresse du site, puis **Package for stores → Android**. L'appli affiche le site en ligne : chaque mise à jour du site arrive dans l'appli sans avoir à la republier.
+
 ## Mettre le site en ligne (gratuit, environ 10 minutes)
 
 1. Créer un compte sur [github.com](https://github.com) s'il n'existe pas déjà.

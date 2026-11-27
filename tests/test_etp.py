@@ -57,5 +57,12 @@ class Parsing(unittest.TestCase):
         self.assertEqual(day["src"], "mf")
 
 
+class Names(unittest.TestCase):
+    def test_pretty(self):
+        self.assertEqual(build_data.pretty_name("LE DIMITILE_SAPC"), "Le Dimitile (SAPC)")
+        self.assertEqual(build_data.pretty_name("LIGNE-PARADIS - CIRAD"), "Ligne-Paradis (CIRAD)")
+        self.assertEqual(build_data.pretty_name("PLAINE DES PALMISTES"), "Plaine des Palmistes")
+
+
 if __name__ == "__main__":
     unittest.main()

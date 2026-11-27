@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ETP Réunion — l'évapotranspiration, station par station</title>
 <meta name="description" content="Évapotranspiration (ETP) quotidienne gratuite pour chaque station météo de La Réunion. Pour les planteurs et les techniciens.">
+<meta name="theme-color" content="#0d4152">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/favicon.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600&display=swap" rel="stylesheet">
@@ -186,6 +192,13 @@ h1 .unit{font-size:calc(40*var(--u));opacity:.85;margin-left:calc(6*var(--u))}
 .badge::before{content:"";width:calc(7*var(--u));height:calc(7*var(--u));border-radius:50%;background:#fff}
 .badge.calc::before{background:var(--calc)}
 .badge.none::before{background:transparent;box-shadow:inset 0 0 0 1.5px #fff}
+.badge.approx{background:rgba(255,197,107,.22)}.badge.approx::before{background:transparent;box-shadow:inset 0 0 0 2px var(--calc)}
+.warn{margin-top:calc(14*var(--u));padding:calc(10*var(--u)) calc(14*var(--u));border-radius:calc(14*var(--u));background:rgba(255,197,107,.16);box-shadow:inset 0 0 0 1px rgba(255,197,107,.45);font-size:calc(13.5*var(--u));line-height:1.5;width:calc(500*var(--u));animation:riseIn .6s var(--e-out) .3s both}
+.warn b{color:var(--calc)}.warn button{border:0;background:none;text-decoration:underline;cursor:pointer;font-weight:700;padding:0}
+.hero.has-warn h1{font-size:calc(50*var(--u));line-height:calc(60*var(--u));margin-top:calc(12*var(--u))}
+.hero.has-warn h1 .big{font-size:calc(74*var(--u))}
+.hero.has-warn .blurb{margin-top:calc(10*var(--u))}
+@media (max-width:860px){.warn{width:auto}.hero.has-warn h1{font-size:calc(44*var(--u));line-height:calc(54*var(--u))}.hero.has-warn h1 .big{font-size:calc(78*var(--u))}}
 .metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:calc(6*var(--u));margin-top:calc(18*var(--u));padding-top:calc(16*var(--u));border-top:1px solid rgba(255,255,255,.18)}
 .metrics div{display:flex;flex-direction:column;align-items:flex-start;gap:calc(5*var(--u));font-size:calc(14*var(--u));font-weight:600}
 .metrics svg{width:calc(18*var(--u));height:calc(18*var(--u));opacity:.9}
@@ -251,7 +264,7 @@ th[aria-sort="ascending"]::after{content:" ↑"}
 tbody tr{cursor:pointer;transition:background .15s}
 tbody tr:hover,tbody tr.sel{background:rgba(255,255,255,.1)}
 .src{display:inline-block;width:calc(8*var(--u));height:calc(8*var(--u));border-radius:50%;background:#fff;margin-right:calc(6*var(--u))}
-.src.calc{background:var(--calc)}.src.none{background:transparent;box-shadow:inset 0 0 0 1.5px #fff}
+.src.calc{background:var(--calc)}.src.approx{background:transparent;box-shadow:inset 0 0 0 2px var(--calc)}.src.none{background:transparent;box-shadow:inset 0 0 0 1.5px #fff}
 .btn{border:0;cursor:pointer;border-radius:999px;padding:calc(9*var(--u)) calc(16*var(--u));font-size:calc(13*var(--u));font-weight:600;background:rgba(255,255,255,.2);display:inline-flex;gap:calc(8*var(--u));align-items:center;transition:background .2s}
 .btn:hover{background:rgba(255,255,255,.3)}
 .btn svg{width:calc(16*var(--u));height:calc(16*var(--u))}
@@ -407,6 +420,7 @@ body[data-demo="1"] .demo{display:block}
     <span class="chip"><span class="dot"></span><span id="chipTxt">Évapotranspiration · hier</span></span>
     <h1><span class="ln"><span id="h1a">—</span></span><span class="ln"><span id="h1b">d'eau perdue hier</span></span></h1>
     <p class="blurb" id="blurb"></p>
+    <div class="warn" id="warn" hidden></div>
   </section>
 
   <section class="forecast" aria-label="ETP des 7 derniers jours">
@@ -441,7 +455,7 @@ body[data-demo="1"] .demo{display:block}
           <strong>ETP du jour</strong>
           <div class="bar"></div>
           <div class="ends"><span id="smin">2 mm</span><span id="smax">7 mm</span></div>
-          <p>Contour de l'île simplifié. Stations grisées : ETP non disponible.</p>
+          <p>Contour de l'île simplifié. Point plein : mesure ou calcul complet. Point pâle en pointillés : estimation approximative. Gris : pas de valeur récente.</p>
         </div>
       </div>
     </div>
@@ -456,7 +470,7 @@ body[data-demo="1"] .demo{display:block}
       <div class="tablewrap"><table id="tbl"><thead><tr>
         <th data-k="name">Station</th><th data-k="alt">Alt.</th><th data-k="etp" aria-sort="descending">ETP</th>
         <th data-k="rr">Pluie</th><th data-k="etp7">ETP 7 j</th><th data-k="src">Source</th></tr></thead><tbody></tbody></table></div>
-      <p class="note"><span class="src"></span>Publiée par Météo-France &nbsp; <span class="src calc"></span>Calculée ici (FAO-56 Penman-Monteith) &nbsp; <span class="src none"></span>Non disponible. Une valeur « estimée » signifie qu'un paramètre manquait et a été estimé selon la méthode FAO-56.</p>
+      <p class="note"><span class="src"></span>Mesure Météo-France &nbsp; <span class="src calc"></span>Calcul FAO-56 complet (température, humidité, vent, rayonnement) &nbsp; <span class="src approx"></span>Estimation approximative : la station ne mesure que la température, précision d'environ ±25 % &nbsp; <span class="src none"></span>Non disponible. Une date entre parenthèses signale une valeur de plus de 3 jours.</p>
     </div>
   </section>
 
@@ -483,7 +497,8 @@ body[data-demo="1"] .demo{display:block}
     <ul>
       <li>Les mesures des stations sont les <b>données climatologiques quotidiennes de Météo-France</b>, publiées en données ouvertes sur data.gouv.fr (Licence Ouverte 2.0).</li>
       <li>Quand Météo-France publie l'ETP d'une station, on l'affiche telle quelle.</li>
-      <li>Sinon, on la calcule avec la méthode de référence de la FAO (bulletin n°56, Penman-Monteith) à partir des températures, de l'humidité, du vent et du rayonnement. S'il manque une mesure, elle est estimée selon la même méthode et la valeur est marquée « estimée ».</li>
+      <li>Sinon, on la calcule avec la méthode de référence de la FAO (bulletin n°56, Penman-Monteith) à partir des températures, de l'humidité, du vent et du rayonnement : c'est un <b>calcul FAO-56</b>.</li>
+      <li>Beaucoup de stations des Hauts ne mesurent que la température et la pluie. L'ETP y est alors estimée à partir de la température seule (méthode de secours FAO-56) : c'est une <b>estimation approximative</b>, précise à environ ±25 %, signalée par « ≈ ».</li>
       <li>Les données sont mises à jour automatiquement chaque matin.</li>
     </ul>
     <h3>« Combien arroser ? »</h3>
@@ -515,8 +530,18 @@ const date = s => new Date(s + "T12:00:00");
 const wxOf = d => !d ? "sun" : (d.rr >= 4 ? "rain" : (d.rr > 0.4 || (d.um != null && d.um >= 82) || (d.glot != null && d.glot < 1600)) ? "cloud" : "sun");
 const icoOf = d => ({ rain: "i-rain", cloud: (d && d.rr > 0.4) ? "i-cloud" : "i-psun", sun: "i-sun" })[wxOf(d)];
 const el = (tag, attrs = {}, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
-const srcLabel = d => !d || !d.src ? "Non disponible" : SRC[d.src] + (d.est && d.est.length ? " · estimée" : "");
-const srcCls = d => !d || !d.src ? "none" : d.src;
+// fiabilité : mf = mesure Météo-France · calc = calcul FAO-56 complet (au plus vent ou humidité estimé)
+// approx = rayonnement absent -> calcul à partir de la température seule, fourchette ±25 %
+const rel = d => !d || d.etp == null || !d.src ? "none" : d.src === "mf" ? "mf" : (d.est || []).includes("rayonnement") ? "approx" : "calc";
+const REL = { mf: "Mesure Météo-France", calc: "Calcul FAO-56", approx: "Estimation approximative", none: "Non disponible" };
+const srcLabel = d => REL[rel(d)] + (rel(d) === "calc" && d.est && d.est.length ? ` (${d.est.join(", ")} estimé)` : "");
+const srcCls = d => rel(d);
+const ageDays = d => d ? Math.round((date(DATA.latest_date) - date(d.date)) / 864e5) : 99;
+const stale = d => ageDays(d) > 3;
+const shortDate = d => date(d.date).toLocaleDateString("fr-FR", { day: "numeric", month: "short" });
+const range = v => `${fmt(v * .75)} et ${fmt(v * 1.25)} mm`;
+const usable = s => { const d = lastWith(s); return d && !stale(d); };
+const reliable = s => { const d = lastWith(s); return d && !stale(d) && rel(d) !== "approx"; };
 function smooth(pts) {               // courbe lissée (Catmull-Rom -> Bézier)
   let p = `M${pts[0][0]},${pts[0][1]}`;
   for (let i = 0; i < pts.length - 1; i++) {
@@ -572,12 +597,19 @@ function renderHero(st) {
   const d = lastWith(st), ld = lastDay(st), wk = lastN(st, 7);
   const when = d ? date(d.date).toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }) : "";
   $("#chipTxt").textContent = `Évapotranspiration · ${when}`;
-  $("#h1a").innerHTML = d ? `<span class="big">${fmt(d.etp)}</span><span class="unit">mm</span>` : "Pas de donnée";
+  $("#h1a").innerHTML = d ? `<span class="big">${rel(d) === "approx" ? "≈" : ""}${fmt(d.etp)}</span><span class="unit">mm</span>` : "Pas de donnée";
   $("#h1b").textContent = d ? "d'eau évaporée" : "pour cette station";
   const etp7 = sum(wk, "etp"), rr7 = sum(wk, "rr");
   $("#blurb").innerHTML = d
     ? `À <b>${st.name}</b>, le sol et les plantes ont perdu <b>${fmt(d.etp)} litres d'eau par m²</b> ce jour-là, pour <b>${fmt(d.rr || 0)} mm</b> de pluie. Sur 7 jours : <b>${fmt(etp7, 0)} mm</b> évaporés contre <b>${fmt(rr7, 0)} mm</b> tombés${etp7 > rr7 ? " — le sol s'assèche." : " — la pluie a compensé."}`
     : `Cette station ne mesure pas assez de paramètres pour calculer l'ETP. Choisissez une station voisine${ld && ld.rr != null ? ` (pluie relevée ici : ${fmt(ld.rr)} mm)` : ""}.`;
+  const w = $("#warn"), alt = DATA.stations.filter(s => s.id !== st.id && reliable(s)).sort((a, b) => dist(a, st) - dist(b, st))[0];
+  const goto = alt ? ` Station fiable la plus proche : <button data-id="${alt.id}">${alt.name}</button> (${fmt(dist(alt, st), 0)} km, ${fmt(lastWith(alt).etp)} mm).` : "";
+  w.hidden = true;
+  if (d && stale(d)) { w.hidden = false; w.innerHTML = `<b>Donnée ancienne :</b> dernière ETP disponible le ${date(d.date).toLocaleDateString("fr-FR", { day: "numeric", month: "long" })} (station en panne ou données en retard).${goto}`; }
+  else if (rel(d) === "approx") { w.hidden = false; w.innerHTML = `<b>Estimation approximative :</b> cette station ne mesure que la température et la pluie. La valeur réelle est probablement entre ${range(d.etp)}.${goto}`; }
+  $(".hero").classList.toggle("has-warn", !w.hidden);
+  const gb = $("button", w); if (gb) gb.onclick = () => select(gb.dataset.id);
   ["#h1a", "#h1b"].forEach(s => { const e = $(s); e.style.animation = "none"; e.offsetWidth; e.style.animation = ""; });
   const b = $("#blurb"); b.style.animation = "none"; b.offsetWidth; b.style.animation = "wipeDown .9s var(--e-soft) .2s both";
 }
@@ -587,7 +619,7 @@ function renderWeek(st, first) {
   const T = $("#temps"), D = $("#days"); T.innerHTML = D.innerHTML = "";
   wk.forEach((d, i) => {
     const t = document.createElement("div"); t.className = "t"; t.style.animationDelay = (first ? 1.26 : .05) + i * .07 + "s";
-    t.innerHTML = `<svg><use href="#${icoOf(d)}"/></svg><div class="v">${fmt(d.etp)}<small>mm</small></div><div class="r">${d.rr ? "pluie " + fmt(d.rr) : ""}</div>`;
+    t.innerHTML = `<svg><use href="#${icoOf(d)}"/></svg><div class="v">${rel(d) === "approx" ? "≈" : ""}${fmt(d.etp)}<small>mm</small></div><div class="r">${d.rr ? "pluie " + fmt(d.rr) : ""}</div>`;
     T.appendChild(t);
     const s = document.createElement("span"); s.className = i === wk.length - 1 ? "on" : "";
     s.style.animationDelay = (first ? 2.1 : .3) + i * .055 + "s";
@@ -632,8 +664,8 @@ function renderBig(st) {
   $("#bigCard").innerHTML = `
     <div class="place"><svg><use href="#i-pin"/></svg>${st.name}</div>
     <div class="alt">${Math.round(st.alt)} m d'altitude · ${d ? date(d.date).toLocaleDateString("fr-FR", { day: "numeric", month: "long" }) : "pas de donnée récente"}</div>
-    <div class="bigv swap">${fmt(d && d.etp)}<i>mm</i></div>
-    <span class="badge ${srcCls(d)}">${srcLabel(d)}</span>
+    <div class="bigv swap">${rel(d) === "approx" ? "≈" : ""}${fmt(d && d.etp)}<i>mm</i></div>
+    <span class="badge ${srcCls(d)}">${srcLabel(d)}${d && stale(d) ? " · " + shortDate(d) : ""}</span>
     <div class="metrics">
       <div><svg><use href="#i-temp"/></svg>${fmt(ld.tx, 0)}°<small>max</small></div>
       <div><svg><use href="#i-hum"/></svg>${ld.um == null ? "—" : Math.round(ld.um) + "%"}<small>humidité</small></div>
@@ -660,23 +692,25 @@ function renderCrop(st) {
 }
 
 function renderNear(st) {
-  const others = DATA.stations.filter(s => s.id !== st.id && lastWith(s)).sort((a, b) => dist(a, st) - dist(b, st)).slice(0, 2);
+  const near = s => dist(s, st) + (reliable(s) ? 0 : 15);  // une station fiable un peu plus loin passe avant une estimation
+  const others = DATA.stations.filter(s => s.id !== st.id && usable(s)).sort((a, b) => near(a) - near(b)).slice(0, 2);
   ["#near1", "#near2"].forEach((sel, i) => {
     const s = others[i], b = $(sel); if (!s) { b.style.display = "none"; return; }
     const d = lastWith(s);
     b.innerHTML = `<div><div class="k">À ${fmt(dist(s, st), 0)} km</div><div class="n">${s.name}</div><div class="s">${Math.round(s.alt)} m · ${srcLabel(d)}</div></div>
-      <div class="rv">${fmt(d.etp)}<small>mm</small><svg><use href="#${icoOf(lastDay(s))}"/></svg></div>`;
+      <div class="rv">${rel(d) === "approx" ? "≈" : ""}${fmt(d.etp)}<small>mm</small><svg><use href="#${icoOf(lastDay(s))}"/></svg></div>`;
     b.onclick = () => select(s.id);
     b.setAttribute("aria-label", `Voir ${s.name}`);
   });
 }
 
 function renderSrc(st) {
-  const ds = st.days, n = k => ds.filter(d => d.src === k).length;
+  const ds = st.days, n = k => ds.filter(d => rel(d) === k).length;
   $("#srcCard").innerHTML = `<h3>Fiabilité · ${ds.length} jours</h3>
-    <ul><li><span class="src"></span>${n("mf")} valeurs publiées par Météo-France</li>
-    <li><span class="src calc"></span>${n("calc")} valeurs calculées (FAO-56)${ds.some(d => d.est && d.est.length) ? `, dont ${ds.filter(d => d.est && d.est.length).length} estimées` : ""}</li>
-    <li><span class="src none"></span>${ds.filter(d => !d.src).length} jours sans ETP</li></ul>
+    <ul><li><span class="src"></span>${n("mf")} mesures Météo-France</li>
+    <li><span class="src calc"></span>${n("calc")} calculs FAO-56 complets</li>
+    <li><span class="src approx"></span>${n("approx")} estimations approximatives (±25 %)</li>
+    <li><span class="src none"></span>${n("none")} jours sans ETP</li></ul>
     <p class="note">Coordonnées : ${st.lat.toFixed(3)}, ${st.lon.toFixed(3)} · identifiant ${st.id}</p>`;
 }
 
@@ -726,13 +760,15 @@ function heat(v, lo, hi) {
 function renderMap() {
   const svg = $("#map"); svg.innerHTML = "";
   el("path", { d: smooth(COAST.concat([COAST[0]]).map(([lo, la]) => px(lo, la))) + "Z", class: "island" }, svg);
-  const vals = DATA.stations.map(s => lastWith(s)).filter(Boolean).map(d => d.etp);
+  const vals = DATA.stations.filter(usable).map(s => lastWith(s).etp);
   const lo = Math.floor(Math.min(...vals)), hi = Math.ceil(Math.max(...vals));
   $("#smin").textContent = lo + " mm"; $("#smax").textContent = hi + " mm";
   DATA.stations.forEach(s => {
     const [x, y] = px(s.lon, s.lat), d = lastWith(s), g = el("g", { class: s.id === state.id ? "sel" : "" }, svg);
-    el("circle", { cx: x, cy: y, r: s.id === state.id ? 10 : 7.5, fill: d ? heat(d.etp, lo, hi) : "rgba(255,255,255,.25)", class: "stn" + (s.id === state.id ? " sel" : "") }, g);
-    el("text", { x: x + 12, y: y + 4, class: "lbl" }, g).textContent = `${s.name} · ${d ? fmt(d.etp) + " mm" : "n.d."}`;
+    const ok = d && !stale(d), ap = ok && rel(d) === "approx";
+    el("circle", { cx: x, cy: y, r: s.id === state.id ? 10 : 7.5, fill: ok ? heat(d.etp, lo, hi) : "rgba(255,255,255,.25)", "fill-opacity": ap ? .45 : 1,
+      stroke: ap ? heat(d.etp, lo, hi) : "none", "stroke-width": ap ? 2 : 0, "stroke-dasharray": ap ? "3 2" : "", class: "stn" + (s.id === state.id ? " sel" : "") }, g);
+    el("text", { x: x + 12, y: y + 4, class: "lbl" }, g).textContent = `${s.name} · ${!d ? "n.d." : (ap ? "≈" : "") + fmt(d.etp) + " mm" + (stale(d) ? " (" + shortDate(d) + ")" : "")}`;
     g.addEventListener("click", () => select(s.id));
     g.setAttribute("tabindex", 0); g.setAttribute("role", "button"); g.setAttribute("aria-label", s.name);
     g.addEventListener("keydown", e => e.key === "Enter" && select(s.id));
@@ -742,7 +778,7 @@ function renderTable() {
   const rows = DATA.stations.map(s => { const d = lastWith(s); return { s, name: s.name, alt: s.alt, etp: d ? d.etp : -1, rr: lastDay(s).rr ?? -1, etp7: sum(lastN(s, 7), "etp"), src: srcLabel(d), d }; });
   const [k, dir] = state.sort;
   rows.sort((a, b) => (a[k] > b[k] ? 1 : a[k] < b[k] ? -1 : 0) * dir);
-  $("#tbl tbody").innerHTML = rows.map(r => `<tr data-id="${r.s.id}" class="${r.s.id === state.id ? "sel" : ""}"><td>${r.name}</td><td>${Math.round(r.alt)} m</td><td><b>${r.etp < 0 ? "—" : fmt(r.etp)}</b></td><td>${r.rr < 0 ? "—" : fmt(r.rr)}</td><td>${r.d ? fmt(r.etp7, 0) : "—"}</td><td style="text-align:left"><span class="src ${srcCls(r.d)}"></span>${r.src}</td></tr>`).join("");
+  $("#tbl tbody").innerHTML = rows.map(r => `<tr data-id="${r.s.id}" class="${r.s.id === state.id ? "sel" : ""}"><td>${r.name}</td><td>${Math.round(r.alt)} m</td><td><b>${r.etp < 0 ? "—" : (rel(r.d) === "approx" ? "≈" : "") + fmt(r.etp)}</b>${r.d && stale(r.d) ? ` <small style="opacity:.7">(${shortDate(r.d)})</small>` : ""}</td><td>${r.rr < 0 ? "—" : fmt(r.rr)}</td><td>${r.d ? fmt(r.etp7, 0) : "—"}</td><td style="text-align:left"><span class="src ${srcCls(r.d)}"></span>${r.src}</td></tr>`).join("");
   $$("#tbl th").forEach(th => th.dataset.k === k ? th.setAttribute("aria-sort", dir > 0 ? "ascending" : "descending") : th.removeAttribute("aria-sort"));
   $$("#tbl tbody tr").forEach(tr => tr.onclick = () => select(tr.dataset.id));
 }
@@ -788,7 +824,7 @@ function init(data) {
   $("#aboutSrc").innerHTML = `Source : <a href="${data.source_url}" target="_blank" rel="noopener">${data.source}</a>. Mise à jour : ${new Date(data.generated_at).toLocaleString("fr-FR")}.`;
   const sel = $("#station");
   [...DATA.stations].sort((a, b) => a.name.localeCompare(b.name, "fr")).forEach(s => {
-    const o = document.createElement("option"); o.value = s.id; o.textContent = s.name + (lastWith(s) ? "" : " (ETP n.d.)"); sel.appendChild(o);
+    const o = document.createElement("option"); o.value = s.id; o.textContent = s.name + (!lastWith(s) ? " (pas d'ETP)" : stale(lastWith(s)) ? " (en retard)" : rel(lastWith(s)) === "approx" ? " (estimation)" : ""); sel.appendChild(o);
   });
   sel.onchange = () => select(sel.value);
   $$(".seg button").forEach(b => b.onclick = () => setMode(b.dataset.mode));
@@ -812,7 +848,7 @@ function init(data) {
     navigator.geolocation.getCurrentPosition(p => {
       btn.classList.remove("busy");
       const me = { lat: p.coords.latitude, lon: p.coords.longitude };
-      const best = DATA.stations.filter(s => lastWith(s)).sort((a, b) => dist(a, me) - dist(b, me))[0];
+      const best = DATA.stations.filter(usable).sort((a, b) => dist(a, me) - dist(b, me) + (reliable(a) ? 0 : 10) - (reliable(b) ? 0 : 10))[0];
       if (best) select(best.id);
     }, () => { btn.classList.remove("busy"); alertMsg("Position non disponible : choisissez votre station dans la liste."); }, { timeout: 10000 });
   };
@@ -821,7 +857,7 @@ function init(data) {
   // station de départ : lien partagé > dernier choix > Pierrefonds/sud > première avec ETP
   const hs = decodeURIComponent(location.hash.slice(1)), cut = hs.indexOf("-"), hm = cut < 0 ? hs : hs.slice(0, cut), hid = cut < 0 ? "" : hs.slice(cut + 1);
   let saved = null; try { saved = localStorage.getItem("etp-station"); } catch (e) {}
-  const start = [hid, saved].find(x => x && ST[x]) || (DATA.stations.find(s => /pierrefonds/i.test(s.name) && lastWith(s)) || DATA.stations.find(s => lastWith(s)) || DATA.stations[0]).id;
+  const start = [hid, saved].find(x => x && ST[x]) || (DATA.stations.find(s => /pierrefonds/i.test(s.name) && usable(s)) || DATA.stations.find(reliable) || DATA.stations[0]).id;
   state.id = start;
   if (hm === "tech") { state.mode = "tech"; document.body.dataset.mode = "tech"; $$(".seg button").forEach(b => b.setAttribute("aria-pressed", b.dataset.mode === "tech")); $$(".nav button").forEach(b => b.toggleAttribute("aria-current", b.dataset.go === "tech")); }
   requestAnimationFrame(moveThumb); setTimeout(moveThumb, 600);
@@ -830,6 +866,9 @@ function init(data) {
 function alertMsg(t) { const d = $(".demo"); const old = d.textContent, was = document.body.dataset.demo; d.textContent = t; document.body.dataset.demo = "1"; setTimeout(() => { d.textContent = old; document.body.dataset.demo = was; }, 3500); }
 
 buildClouds(); initRain();
+if ("serviceWorker" in navigator && location.protocol === "https:") {
+  try { navigator.serviceWorker.register("sw.js").catch(() => {}); } catch (e) {}
+}
 const embedded = JSON.parse($("#embedded-data").textContent || "null");
 if (embedded) init(embedded);
 else fetch("data/etp.json", { cache: "no-cache" }).then(r => r.json()).then(init).catch(() => {

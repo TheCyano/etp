@@ -97,6 +97,16 @@ def day_record(row, lat, alt):
     return rec
 
 
+def pretty_name(raw):
+    """« LE DIMITILE_SAPC » -> « Le Dimitile (SAPC) », « LIGNE-PARADIS - CIRAD » -> « Ligne-Paradis (CIRAD) »."""
+    name = raw.strip().title()
+    for net in ("Sapc", "Cirad"):
+        for sep in ("_", " - ", "-", " "):
+            if name.endswith(sep + net):
+                return f"{name[: -len(sep + net)].strip()} ({net.upper()})"
+    return name.replace("D'", "d'").replace(" De ", " de ").replace(" Des ", " des ").replace(" A ", " à ")
+
+
 def build_stations(merged, keep_days):
     stations = {}
     for (poste, _), row in sorted(merged.items()):
@@ -104,7 +114,7 @@ def build_stations(merged, keep_days):
         if lat is None or lon is None:
             continue
         st = stations.setdefault(poste, {
-            "id": poste, "name": row.get("NOM_USUEL", poste).strip().title(),
+            "id": poste, "name": pretty_name(row.get("NOM_USUEL", poste)),
             "lat": lat, "lon": lon, "alt": alt, "days": []})
         st["days"].append(day_record(row, lat, alt))
     out = []
