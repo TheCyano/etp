@@ -192,6 +192,7 @@ h1 .unit{font-size:calc(40*var(--u));opacity:.85;margin-left:calc(6*var(--u))}
 .badge::before{content:"";width:calc(7*var(--u));height:calc(7*var(--u));border-radius:50%;background:#fff}
 .badge.calc::before{background:var(--calc)}
 .badge.none::before{background:transparent;box-shadow:inset 0 0 0 1.5px #fff}
+.badge.hybrid::before{background:#9fe3c5}.badge.model::before{background:transparent;box-shadow:inset 0 0 0 2px #9fe3c5}
 .badge.approx{background:rgba(255,197,107,.22)}.badge.approx::before{background:transparent;box-shadow:inset 0 0 0 2px var(--calc)}
 .warn{margin-top:calc(14*var(--u));padding:calc(10*var(--u)) calc(14*var(--u));border-radius:calc(14*var(--u));background:rgba(255,197,107,.16);box-shadow:inset 0 0 0 1px rgba(255,197,107,.45);font-size:calc(13.5*var(--u));line-height:1.5;width:calc(500*var(--u));animation:riseIn .6s var(--e-out) .3s both}
 .warn b{color:var(--calc)}.warn button{border:0;background:none;text-decoration:underline;cursor:pointer;font-weight:700;padding:0}
@@ -203,6 +204,8 @@ h1 .unit{font-size:calc(40*var(--u));opacity:.85;margin-left:calc(6*var(--u))}
 .metrics div{display:flex;flex-direction:column;align-items:flex-start;gap:calc(5*var(--u));font-size:calc(14*var(--u));font-weight:600}
 .metrics svg{width:calc(18*var(--u));height:calc(18*var(--u));opacity:.9}
 .metrics small{font-size:calc(10.5*var(--u));font-weight:500;opacity:.7}
+.fcrow{display:flex;gap:calc(16*var(--u));align-items:baseline;margin-top:calc(14*var(--u));padding-top:calc(12*var(--u));border-top:1px solid rgba(255,255,255,.18);font-size:calc(13*var(--u))}
+.fcrow div{display:flex;flex-direction:column}.fcrow small{opacity:.7;font-size:calc(11*var(--u))}.fcrow b{font-size:calc(18*var(--u));font-weight:600}.fcrow span{margin-left:auto;opacity:.6;font-size:calc(11*var(--u))}
 .crop h3{font-size:calc(13*var(--u));text-transform:uppercase;letter-spacing:.12em;opacity:.75;font-weight:600}
 .crops{display:flex;flex-wrap:wrap;gap:calc(6*var(--u));margin-top:calc(12*var(--u))}
 .crops button{border:0;cursor:pointer;border-radius:999px;padding:calc(6*var(--u)) calc(11*var(--u));font-size:calc(12.5*var(--u));font-weight:600;background:rgba(255,255,255,.12);transition:background .2s}
@@ -264,7 +267,7 @@ th[aria-sort="ascending"]::after{content:" ↑"}
 tbody tr{cursor:pointer;transition:background .15s}
 tbody tr:hover,tbody tr.sel{background:rgba(255,255,255,.1)}
 .src{display:inline-block;width:calc(8*var(--u));height:calc(8*var(--u));border-radius:50%;background:#fff;margin-right:calc(6*var(--u))}
-.src.calc{background:var(--calc)}.src.approx{background:transparent;box-shadow:inset 0 0 0 2px var(--calc)}.src.none{background:transparent;box-shadow:inset 0 0 0 1.5px #fff}
+.src.calc{background:#fff;opacity:.75}.src.hybrid{background:#9fe3c5}.src.model{background:transparent;box-shadow:inset 0 0 0 2px #9fe3c5}.src.approx{background:transparent;box-shadow:inset 0 0 0 2px var(--calc)}.src.none{background:transparent;box-shadow:inset 0 0 0 1.5px #fff}
 .btn{border:0;cursor:pointer;border-radius:999px;padding:calc(9*var(--u)) calc(16*var(--u));font-size:calc(13*var(--u));font-weight:600;background:rgba(255,255,255,.2);display:inline-flex;gap:calc(8*var(--u));align-items:center;transition:background .2s}
 .btn:hover{background:rgba(255,255,255,.3)}
 .btn svg{width:calc(16*var(--u));height:calc(16*var(--u))}
@@ -418,6 +421,7 @@ body[data-demo="1"] .demo{display:block}
   <!-- PLANTEUR -->
   <section class="hero" aria-live="polite">
     <span class="chip"><span class="dot"></span><span id="chipTxt">Évapotranspiration · hier</span></span>
+    <span class="chip" id="chipFc" hidden style="margin-left:6px"><span class="dot" style="background:#9fe3c5;box-shadow:0 0 8px #9fe3c5"></span><span id="chipFcTxt"></span></span>
     <h1><span class="ln"><span id="h1a">—</span></span><span class="ln"><span id="h1b">d'eau perdue hier</span></span></h1>
     <p class="blurb" id="blurb"></p>
     <div class="warn" id="warn" hidden></div>
@@ -455,7 +459,7 @@ body[data-demo="1"] .demo{display:block}
           <strong>ETP du jour</strong>
           <div class="bar"></div>
           <div class="ends"><span id="smin">2 mm</span><span id="smax">7 mm</span></div>
-          <p>Contour de l'île simplifié. Point plein : mesure ou calcul complet. Point pâle en pointillés : estimation approximative. Gris : pas de valeur récente.</p>
+          <p>Contour de l'île simplifié. Point plein : mesure ou calcul à partir de la station. Point pâle en pointillés : modèle seul ou estimation approximative. Gris : pas de valeur récente.</p>
         </div>
       </div>
     </div>
@@ -470,7 +474,7 @@ body[data-demo="1"] .demo{display:block}
       <div class="tablewrap"><table id="tbl"><thead><tr>
         <th data-k="name">Station</th><th data-k="alt">Alt.</th><th data-k="etp" aria-sort="descending">ETP</th>
         <th data-k="rr">Pluie</th><th data-k="etp7">ETP 7 j</th><th data-k="src">Source</th></tr></thead><tbody></tbody></table></div>
-      <p class="note"><span class="src"></span>Mesure Météo-France &nbsp; <span class="src calc"></span>Calcul FAO-56 complet (température, humidité, vent, rayonnement) &nbsp; <span class="src approx"></span>Estimation approximative : la station ne mesure que la température, précision d'environ ±25 % &nbsp; <span class="src none"></span>Non disponible. Une date entre parenthèses signale une valeur de plus de 3 jours.</p>
+      <p class="note"><span class="src"></span>Mesure Météo-France &nbsp; <span class="src calc"></span>Calcul FAO-56 complet (température, humidité, vent, rayonnement) &nbsp; <span class="src hybrid"></span>Calcul station + modèles : température de la station, rayonnement, humidité et vent des modèles météo, corrigés chaque jour par les stations Météo-France voisines (erreur mesurée affichée) &nbsp; <span class="src model"></span>Modèle seul &nbsp; <span class="src approx"></span>Estimation approximative (secours, ±25 %) &nbsp; <span class="src none"></span>Non disponible. Une date entre parenthèses signale une valeur de plus de 3 jours.</p>
     </div>
   </section>
 
@@ -498,11 +502,14 @@ body[data-demo="1"] .demo{display:block}
       <li>Les mesures des stations sont les <b>données climatologiques quotidiennes de Météo-France</b>, publiées en données ouvertes sur data.gouv.fr (Licence Ouverte 2.0).</li>
       <li>Quand Météo-France publie l'ETP d'une station, on l'affiche telle quelle.</li>
       <li>Sinon, on la calcule avec la méthode de référence de la FAO (bulletin n°56, Penman-Monteith) à partir des températures, de l'humidité, du vent et du rayonnement : c'est un <b>calcul FAO-56</b>.</li>
-      <li>Beaucoup de stations des Hauts ne mesurent que la température et la pluie. L'ETP y est alors estimée à partir de la température seule (méthode de secours FAO-56) : c'est une <b>estimation approximative</b>, précise à environ ±25 %, signalée par « ≈ ».</li>
+      <li>Pour les stations qui ne mesurent que la température et la pluie, on combine leur température avec le rayonnement, l'humidité et le vent de modèles météo (AROME 2,5 km de Météo-France et 5 modèles mondiaux via Open-Meteo), puis on corrige chaque jour avec l'erreur constatée aux stations Météo-France voisines.</li>
+      <li>En dernier recours, sans modèle disponible, l'ETP est estimée à partir de la température seule. L'ETP y est alors estimée à partir de la température seule (méthode de secours FAO-56) : c'est une <b>estimation approximative</b>, précise à environ ±25 %, signalée par « ≈ ».</li>
       <li>Les données sont mises à jour automatiquement chaque matin.</li>
     </ul>
     <h3>« Combien arroser ? »</h3>
     <p>Besoin de la culture = ETP × coefficient cultural (valeurs indicatives FAO-56 en pleine croissance), moins la pluie tombée. C'est un ordre de grandeur, pas une prescription : le sol, l'âge des plants et le paillage changent beaucoup les besoins.</p>
+    <h3>Précision mesurée</h3>
+    <p id="aboutPrec">—</p>
     <p class="note" id="aboutSrc"></p>
   </div>
 </div>
@@ -532,16 +539,20 @@ const icoOf = d => ({ rain: "i-rain", cloud: (d && d.rr > 0.4) ? "i-cloud" : "i-
 const el = (tag, attrs = {}, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
 // fiabilité : mf = mesure Météo-France · calc = calcul FAO-56 complet (au plus vent ou humidité estimé)
 // approx = rayonnement absent -> calcul à partir de la température seule, fourchette ±25 %
-const rel = d => !d || d.etp == null || !d.src ? "none" : d.src === "mf" ? "mf" : (d.est || []).includes("rayonnement") ? "approx" : "calc";
-const REL = { mf: "Mesure Météo-France", calc: "Calcul FAO-56", approx: "Estimation approximative", none: "Non disponible" };
-const srcLabel = d => REL[rel(d)] + (rel(d) === "calc" && d.est && d.est.length ? ` (${d.est.join(", ")} estimé)` : "");
+const rel = d => !d || d.etp == null || !d.src ? "none" : d.src === "mf" ? "mf" : d.src === "hybrid" ? "hybrid" : d.src === "model" ? "model"
+  : (d.est || []).includes("rayonnement") ? "approx" : "calc";
+const REL = { mf: "Mesure Météo-France", calc: "Calcul complet (mesures station)", hybrid: "Calcul station + modèles", model: "Modèle météo",
+  approx: "Estimation approximative", none: "Non disponible" };
+const srcLabel = d => REL[rel(d)] + (rel(d) === "calc" && d.est && d.est.length ? ` (${d.est.join(", ")} estimé)` : "")
+  + (d && d.err != null && (rel(d) === "hybrid" || rel(d) === "model") ? ` · ±${fmt(d.err)} mm` : "");
 const srcCls = d => rel(d);
 const ageDays = d => d ? Math.round((date(DATA.latest_date) - date(d.date)) / 864e5) : 99;
 const stale = d => ageDays(d) > 3;
 const shortDate = d => date(d.date).toLocaleDateString("fr-FR", { day: "numeric", month: "short" });
 const range = v => `${fmt(v * .75)} et ${fmt(v * 1.25)} mm`;
 const usable = s => { const d = lastWith(s); return d && !stale(d); };
-const reliable = s => { const d = lastWith(s); return d && !stale(d) && rel(d) !== "approx"; };
+const reliable = s => { const d = lastWith(s); return d && !stale(d) && (rel(d) === "mf" || rel(d) === "calc" || (rel(d) === "hybrid" && (d.err ?? 9) <= 0.7)); };
+const fc = (s, i) => (s.forecast || [])[i];
 function smooth(pts) {               // courbe lissée (Catmull-Rom -> Bézier)
   let p = `M${pts[0][0]},${pts[0][1]}`;
   for (let i = 0; i < pts.length - 1; i++) {
@@ -597,6 +608,9 @@ function renderHero(st) {
   const d = lastWith(st), ld = lastDay(st), wk = lastN(st, 7);
   const when = d ? date(d.date).toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }) : "";
   $("#chipTxt").textContent = `Évapotranspiration · ${when}`;
+  const f1 = fc(st, 1) || fc(st, 0);
+  $("#chipFc").hidden = !f1;
+  if (f1) $("#chipFcTxt").textContent = `Prévision ${date(f1.date).toLocaleDateString("fr-FR", { weekday: "long" })} : ${fmt(f1.etp)} mm`;
   $("#h1a").innerHTML = d ? `<span class="big">${rel(d) === "approx" ? "≈" : ""}${fmt(d.etp)}</span><span class="unit">mm</span>` : "Pas de donnée";
   $("#h1b").textContent = d ? "d'eau évaporée" : "pour cette station";
   const etp7 = sum(wk, "etp"), rr7 = sum(wk, "rr");
@@ -607,6 +621,8 @@ function renderHero(st) {
   const goto = alt ? ` Station fiable la plus proche : <button data-id="${alt.id}">${alt.name}</button> (${fmt(dist(alt, st), 0)} km, ${fmt(lastWith(alt).etp)} mm).` : "";
   w.hidden = true;
   if (d && stale(d)) { w.hidden = false; w.innerHTML = `<b>Donnée ancienne :</b> dernière ETP disponible le ${date(d.date).toLocaleDateString("fr-FR", { day: "numeric", month: "long" })} (station en panne ou données en retard).${goto}`; }
+  else if (rel(d) === "model") { w.hidden = false; w.innerHTML = `<b>Pas de mesure ici :</b> valeur issue des modèles météo, corrigée par les stations Météo-France voisines. Erreur typique : ±${fmt(d.err)} mm.${goto}`; }
+  else if (rel(d) === "hybrid" && d.err > 0.8) { w.hidden = false; w.innerHTML = `<b>Précision moyenne :</b> erreur typique ±${fmt(d.err)} mm dans ce secteur.${goto}`; }
   else if (rel(d) === "approx") { w.hidden = false; w.innerHTML = `<b>Estimation approximative :</b> cette station ne mesure que la température et la pluie. La valeur réelle est probablement entre ${range(d.etp)}.${goto}`; }
   $(".hero").classList.toggle("has-warn", !w.hidden);
   const gb = $("button", w); if (gb) gb.onclick = () => select(gb.dataset.id);
@@ -671,7 +687,8 @@ function renderBig(st) {
       <div><svg><use href="#i-hum"/></svg>${ld.um == null ? "—" : Math.round(ld.um) + "%"}<small>humidité</small></div>
       <div><svg><use href="#i-wind"/></svg>${ld.ffm == null ? "—" : Math.round(ld.ffm * 3.6)}<small>km/h</small></div>
       <div><svg><use href="#i-drop"/></svg>${fmt(ld.rr || 0)}<small>mm pluie</small></div>
-    </div>`;
+    </div>
+    ${(st.forecast || []).length ? `<div class="fcrow">${st.forecast.map(f => `<div><small>${date(f.date).toLocaleDateString("fr-FR", { weekday: "short", day: "numeric" })}</small><b>${fmt(f.etp)}</b> mm</div>`).join("")}<span>prévision</span></div>` : ""}`;
 }
 
 function renderCrop(st) {
@@ -706,11 +723,11 @@ function renderNear(st) {
 
 function renderSrc(st) {
   const ds = st.days, n = k => ds.filter(d => rel(d) === k).length;
+  const L = [["mf", "mesures Météo-France"], ["calc", "calculs complets (mesures station)"],
+    ["hybrid", `calculs station + modèles${st.err != null ? ` (±${fmt(st.err)} mm)` : ""}`], ["model", "valeurs de modèle corrigées"],
+    ["approx", "estimations approximatives (±25 %)"], ["none", "jours sans ETP"]].filter(([k]) => n(k) > 0);
   $("#srcCard").innerHTML = `<h3>Fiabilité · ${ds.length} jours</h3>
-    <ul><li><span class="src"></span>${n("mf")} mesures Météo-France</li>
-    <li><span class="src calc"></span>${n("calc")} calculs FAO-56 complets</li>
-    <li><span class="src approx"></span>${n("approx")} estimations approximatives (±25 %)</li>
-    <li><span class="src none"></span>${n("none")} jours sans ETP</li></ul>
+    <ul>${L.map(([k, t]) => `<li><span class="src ${k === "mf" ? "" : k}"></span>${n(k)} ${t}</li>`).join("")}</ul>
     <p class="note">Coordonnées : ${st.lat.toFixed(3)}, ${st.lon.toFixed(3)} · identifiant ${st.id}</p>`;
 }
 
@@ -765,7 +782,7 @@ function renderMap() {
   $("#smin").textContent = lo + " mm"; $("#smax").textContent = hi + " mm";
   DATA.stations.forEach(s => {
     const [x, y] = px(s.lon, s.lat), d = lastWith(s), g = el("g", { class: s.id === state.id ? "sel" : "" }, svg);
-    const ok = d && !stale(d), ap = ok && rel(d) === "approx";
+    const ok = d && !stale(d), ap = ok && (rel(d) === "approx" || rel(d) === "model");
     el("circle", { cx: x, cy: y, r: s.id === state.id ? 10 : 7.5, fill: ok ? heat(d.etp, lo, hi) : "rgba(255,255,255,.25)", "fill-opacity": ap ? .45 : 1,
       stroke: ap ? heat(d.etp, lo, hi) : "none", "stroke-width": ap ? 2 : 0, "stroke-dasharray": ap ? "3 2" : "", class: "stn" + (s.id === state.id ? " sel" : "") }, g);
     el("text", { x: x + 12, y: y + 4, class: "lbl" }, g).textContent = `${s.name} · ${!d ? "n.d." : (ap ? "≈" : "") + fmt(d.etp) + " mm" + (stale(d) ? " (" + shortDate(d) + ")" : "")}`;
@@ -822,9 +839,16 @@ function init(data) {
   const h = new Date().getHours();
   $("#hello").textContent = h < 12 ? "Bonjour" : h < 18 ? "Bon après-midi" : "Bonsoir";
   $("#aboutSrc").innerHTML = `Source : <a href="${data.source_url}" target="_blank" rel="noopener">${data.source}</a>. Mise à jour : ${new Date(data.generated_at).toLocaleString("fr-FR")}.`;
+  const F = data.fiabilite;
+  if (F && F.methodes) {
+    const lab = F.libelles || {};
+    $("#aboutPrec").innerHTML = `Chaque jour, le robot teste ses méthodes là où Météo-France publie la vraie ETP, en faisant comme si ces stations ne mesuraient que la température, et garde la meilleure. Erreur moyenne sur les ${F.fenetre_jours} derniers jours :<br>` +
+      Object.entries(F.methodes).sort((a, b) => a[1].mae - b[1].mae).map(([k, v]) => `• ${lab[k] || k} : <b>±${fmt(v.mae, 2)} mm</b>`).join("<br>") +
+      `<br>À titre de comparaison, l'estimation par la température seule se trompe en moyenne de ±0,84 mm (test sur 16 stations, 2022-2026).`;
+  }
   const sel = $("#station");
   [...DATA.stations].sort((a, b) => a.name.localeCompare(b.name, "fr")).forEach(s => {
-    const o = document.createElement("option"); o.value = s.id; o.textContent = s.name + (!lastWith(s) ? " (pas d'ETP)" : stale(lastWith(s)) ? " (en retard)" : rel(lastWith(s)) === "approx" ? " (estimation)" : ""); sel.appendChild(o);
+    const o = document.createElement("option"); o.value = s.id; o.textContent = s.name + (!lastWith(s) ? " (pas d'ETP)" : stale(lastWith(s)) ? " (en retard)" : rel(lastWith(s)) === "approx" ? " (estimation)" : rel(lastWith(s)) === "model" ? " (modèle)" : ""); sel.appendChild(o);
   });
   sel.onchange = () => select(sel.value);
   $$(".seg button").forEach(b => b.onclick = () => setMode(b.dataset.mode));

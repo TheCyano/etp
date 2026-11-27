@@ -9,6 +9,7 @@ import argparse, csv, datetime as dt, gzip, io, json, os, sys, urllib.request
 
 sys.path.insert(0, os.path.dirname(__file__))
 from etp import et0_penman_monteith, wind_10m_to_2m  # noqa: E402
+import enhance  # noqa: E402
 
 DATASET_API = "https://www.data.gouv.fr/api/1/datasets/6569b51ae64326786e4e8e1a/"
 DEPT = "974"
@@ -84,7 +85,7 @@ def day_record(row, lat, alt):
         published = num(row.get("ETPGRILLE"))
 
     rec = {"date": date.isoformat(), "rr": rr, "tn": tn, "tx": tx, "tm": tm,
-           "um": um, "ffm": ffm, "glot": glot, "etp": None, "src": None, "est": []}
+           "um": um, "un": un, "ux": ux, "ffm": ffm, "glot": glot, "etp": None, "src": None, "est": []}
     if published is not None:
         rec.update(etp=round(published, 1), src="mf")
     elif tn is not None and tx is not None and tx >= tn:
@@ -139,6 +140,23 @@ def main():
     cutoff = (dt.date.fromisoformat(latest) - dt.timedelta(days=30)).isoformat()
     stations = [s for s in stations if s["days"] and s["days"][-1]["date"] >= cutoff]
 
+    # amélioration : modèles météo + correction par les stations Météo-France voisines
+    fiab = None
+    try:
+        params = {}
+        pp = os.path.join(os.path.dirname(__file__), "model_params.json")
+        if os.path.exists(pp):
+            v = json.load(open(pp)).get("correction_voisins", {}).get("C_ensemble", {}).get("reglage")
+            if v:  # ex. "L15_H700_k0.75"
+                L, H, k = v.split("_")
+                params["voisins"] = {"L": float(L[1:]), "H": float(H[1:]), "k": float(k[1:])}
+        om = enhance.fetch_openmeteo(stations)
+        ar = enhance.load_arome()
+        print(f"Open-Meteo : {len(om)} stations | AROME : {len(ar)} stations")
+        fiab = enhance.enhance(stations, om, ar, params)
+    except Exception as e:  # le site reste à jour même si une source externe tombe
+        print("Amélioration impossible aujourd'hui :", repr(e))
+
     payload = {
         "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
         "latest_date": latest,
@@ -146,6 +164,7 @@ def main():
         "source": "Météo-France — Données climatologiques de base quotidiennes (data.gouv.fr, Licence Ouverte 2.0)",
         "source_url": "https://www.data.gouv.fr/datasets/donnees-climatologiques-de-base-quotidiennes",
         "stations": stations,
+        "fiabilite": fiab,
     }
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
