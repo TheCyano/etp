@@ -1,0 +1,434 @@
+{
+ "coefficients": {
+  "A_temp": [
+   -0.42477,
+   1.14164,
+   -0.28009,
+   -0.38051,
+   -0.03025
+  ],
+  "B_best_match": [
+   0.81664,
+   0.80992,
+   -0.21126,
+   0.15208,
+   0.03301
+  ],
+  "B_ensemble": [
+   0.20522,
+   0.94975,
+   -0.10587,
+   0.13842,
+   0.01188
+  ],
+  "B_gfs_global": [
+   1.51593,
+   0.58541,
+   -0.24872,
+   0.39438,
+   -0.01243
+  ],
+  "B_icon_global": [
+   1.49452,
+   0.6559,
+   -0.40975,
+   0.41549,
+   -0.03223
+  ],
+  "B_meteofrance_arpege_world": [
+   1.80007,
+   0.4991,
+   -0.31059,
+   0.54439,
+   -0.01587
+  ],
+  "B_om": [
+   0.81664,
+   0.80992,
+   -0.21126,
+   0.15208,
+   0.03301
+  ],
+  "B_ukmo_global_deterministic_10km": [
+   2.73434,
+   0.34664,
+   -0.59691,
+   0.71424,
+   0.01035
+  ],
+  "C_best_match": [
+   -0.0065,
+   0.97987,
+   0.00876,
+   -0.18886,
+   0.03077
+  ],
+  "C_ensemble": [
+   -0.67445,
+   1.11477,
+   0.17202,
+   -0.21905,
+   0.01424
+  ],
+  "C_gfs_global": [
+   0.71493,
+   0.7235,
+   0.01794,
+   0.13198,
+   -0.00488
+  ],
+  "C_icon_global": [
+   0.66464,
+   0.83382,
+   -0.15666,
+   0.13313,
+   -0.02498
+  ],
+  "C_mediane": [
+   -0.4096,
+   1.05893,
+   0.102,
+   -0.1863,
+   0.01947
+  ],
+  "C_meteofrance_arpege_world": [
+   1.21827,
+   0.63028,
+   -0.19264,
+   0.29794,
+   -0.0131
+  ],
+  "C_om_rad_hum_vent": [
+   -0.0065,
+   0.97987,
+   0.00876,
+   -0.18886,
+   0.03077
+  ],
+  "C_ukmo_global_deterministic_10km": [
+   2.11746,
+   0.47418,
+   -0.43721,
+   0.51859,
+   0.00593
+  ],
+  "D_om_rad": [
+   -0.46774,
+   1.0951,
+   -0.08563,
+   -0.30898,
+   -0.02403
+  ],
+  "E_om_rad_hum": [
+   0.00615,
+   0.95686,
+   0.0356,
+   -0.1321,
+   0.03391
+  ],
+  "G_rad_voisin": [
+   2.00236,
+   0.55316,
+   -0.33584,
+   0.44376,
+   -0.11627
+  ],
+  "H_melange_temp_ens": [
+   -1.99854,
+   1.49669,
+   0.1524,
+   -0.6857,
+   0.00576
+  ]
+ },
+ "corrige": {
+  "A_temp": {
+   "n": 15784,
+   "mae": 0.874,
+   "biais": -0.118,
+   "rmse": 1.14
+  },
+  "B_best_match": {
+   "n": 15784,
+   "mae": 0.907,
+   "biais": -0.154,
+   "rmse": 1.199
+  },
+  "B_ensemble": {
+   "n": 12904,
+   "mae": 0.858,
+   "biais": -0.144,
+   "rmse": 1.147
+  },
+  "B_gfs_global": {
+   "n": 15784,
+   "mae": 0.906,
+   "biais": -0.153,
+   "rmse": 1.212
+  },
+  "B_icon_global": {
+   "n": 12904,
+   "mae": 0.96,
+   "biais": -0.157,
+   "rmse": 1.272
+  },
+  "B_meteofrance_arpege_world": {
+   "n": 9264,
+   "mae": 0.934,
+   "biais": -0.139,
+   "rmse": 1.229
+  },
+  "B_om": {
+   "n": 15784,
+   "mae": 0.907,
+   "biais": -0.154,
+   "rmse": 1.199
+  },
+  "B_ukmo_global_deterministic_10km": {
+   "n": 5925,
+   "mae": 0.988,
+   "biais": -0.184,
+   "rmse": 1.297
+  },
+  "C_best_match": {
+   "n": 15784,
+   "mae": 0.833,
+   "biais": -0.137,
+   "rmse": 1.096
+  },
+  "C_ensemble": {
+   "n": 12904,
+   "mae": 0.774,
+   "biais": -0.126,
+   "rmse": 1.024
+  },
+  "C_gfs_global": {
+   "n": 15784,
+   "mae": 0.818,
+   "biais": -0.134,
+   "rmse": 1.09
+  },
+  "C_icon_global": {
+   "n": 12904,
+   "mae": 0.914,
+   "biais": -0.147,
+   "rmse": 1.201
+  },
+  "C_mediane": {
+   "n": 12904,
+   "mae": 0.796,
+   "biais": -0.129,
+   "rmse": 1.051
+  },
+  "C_meteofrance_arpege_world": {
+   "n": 9264,
+   "mae": 0.89,
+   "biais": -0.132,
+   "rmse": 1.167
+  },
+  "C_om_rad_hum_vent": {
+   "n": 15784,
+   "mae": 0.833,
+   "biais": -0.137,
+   "rmse": 1.096
+  },
+  "C_ukmo_global_deterministic_10km": {
+   "n": 5925,
+   "mae": 0.934,
+   "biais": -0.162,
+   "rmse": 1.233
+  },
+  "D_om_rad": {
+   "n": 15784,
+   "mae": 0.823,
+   "biais": -0.134,
+   "rmse": 1.083
+  },
+  "E_om_rad_hum": {
+   "n": 15784,
+   "mae": 0.837,
+   "biais": -0.136,
+   "rmse": 1.098
+  },
+  "G_rad_voisin": {
+   "n": 12890,
+   "mae": 1.145,
+   "biais": -0.299,
+   "rmse": 1.5
+  },
+  "H_melange_temp_ens": {
+   "n": 12904,
+   "mae": 0.732,
+   "biais": -0.107,
+   "rmse": 0.958
+  }
+ },
+ "brut": {
+  "A_temp": {
+   "n": 15784,
+   "mae": 0.737,
+   "biais": 0.096,
+   "rmse": 0.92
+  },
+  "B_best_match": {
+   "n": 15784,
+   "mae": 0.709,
+   "biais": -0.038,
+   "rmse": 0.908
+  },
+  "B_ensemble": {
+   "n": 12904,
+   "mae": 0.677,
+   "biais": 0.037,
+   "rmse": 0.864
+  },
+  "B_gfs_global": {
+   "n": 15784,
+   "mae": 0.778,
+   "biais": 0.113,
+   "rmse": 1.006
+  },
+  "B_icon_global": {
+   "n": 12904,
+   "mae": 0.79,
+   "biais": -0.068,
+   "rmse": 1.003
+  },
+  "B_meteofrance_arpege_world": {
+   "n": 9264,
+   "mae": 0.872,
+   "biais": 0.314,
+   "rmse": 1.103
+  },
+  "B_om": {
+   "n": 15784,
+   "mae": 0.709,
+   "biais": -0.038,
+   "rmse": 0.908
+  },
+  "B_ukmo_global_deterministic_10km": {
+   "n": 5925,
+   "mae": 0.866,
+   "biais": -0.117,
+   "rmse": 1.17
+  },
+  "C_best_match": {
+   "n": 15784,
+   "mae": 0.66,
+   "biais": 0.067,
+   "rmse": 0.847
+  },
+  "C_ensemble": {
+   "n": 12904,
+   "mae": 0.63,
+   "biais": 0.152,
+   "rmse": 0.808
+  },
+  "C_gfs_global": {
+   "n": 15784,
+   "mae": 0.752,
+   "biais": 0.307,
+   "rmse": 0.967
+  },
+  "C_icon_global": {
+   "n": 12904,
+   "mae": 0.712,
+   "biais": 0.012,
+   "rmse": 0.903
+  },
+  "C_mediane": {
+   "n": 12904,
+   "mae": 0.638,
+   "biais": 0.134,
+   "rmse": 0.818
+  },
+  "C_meteofrance_arpege_world": {
+   "n": 9264,
+   "mae": 0.788,
+   "biais": 0.318,
+   "rmse": 1.008
+  },
+  "C_om_rad_hum_vent": {
+   "n": 15784,
+   "mae": 0.66,
+   "biais": 0.067,
+   "rmse": 0.847
+  },
+  "C_ukmo_global_deterministic_10km": {
+   "n": 5925,
+   "mae": 0.78,
+   "biais": 0.044,
+   "rmse": 1.032
+  },
+  "D_om_rad": {
+   "n": 15784,
+   "mae": 0.675,
+   "biais": 0.174,
+   "rmse": 0.85
+  },
+  "E_om_rad_hum": {
+   "n": 15784,
+   "mae": 0.667,
+   "biais": 0.121,
+   "rmse": 0.852
+  },
+  "G_rad_voisin": {
+   "n": 12890,
+   "mae": 0.833,
+   "biais": -0.379,
+   "rmse": 1.121
+  },
+  "H_melange_temp_ens": {
+   "n": 12904,
+   "mae": 0.638,
+   "biais": 0.121,
+   "rmse": 0.8
+  },
+  "F_mesures_completes": {
+   "n": 15782,
+   "mae": 0.027,
+   "biais": -0.01,
+   "rmse": 0.032
+  }
+ },
+ "correction_voisins": {
+  "C_ensemble": {
+   "reglage": "L15_H300_k0.5",
+   "global": {
+    "n": 12904,
+    "mae": 0.589,
+    "biais": 0.028,
+    "rmse": 0.767
+   }
+  },
+  "C_best_match": {
+   "reglage": "L15_H300_k0.5",
+   "global": {
+    "n": 15784,
+    "mae": 0.616,
+    "biais": -0.012,
+    "rmse": 0.801
+   }
+  },
+  "B_ensemble": {
+   "reglage": "L15_H300_k0.5",
+   "global": {
+    "n": 12904,
+    "mae": 0.627,
+    "biais": -0.027,
+    "rmse": 0.816
+   }
+  },
+  "C_om_rad_hum_vent": {
+   "reglage": "L15_H300_k0.5",
+   "global": {
+    "n": 15784,
+    "mae": 0.616,
+    "biais": -0.012,
+    "rmse": 0.801
+   }
+  }
+ },
+ "features": "[X, alt_km, cos(2\u03c0j/365), sin(2\u03c0j/365)]",
+ "genere_le": "2026-11-28T03:50+00:00"
+}
