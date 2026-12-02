@@ -1,7 +1,7 @@
 {
  "periode": [
   "2022-01-01",
-  "2026-11-26"
+  "2026-12-01"
  ],
  "stations_verite": [
   "Bellevue Bras-Panon",
@@ -21,1738 +21,2110 @@
   "Plaine des Cafres",
   "Cilaos"
  ],
- "jours": 15784,
+ "jours": 20943,
  "brut": {
   "A_temp": {
-   "n": 15784,
-   "mae": 0.737,
-   "biais": 0.096,
-   "rmse": 0.92
+   "n": 20943,
+   "mae": 0.765,
+   "biais": 0.228,
+   "rmse": 0.948
   },
   "B_best_match": {
-   "n": 15784,
-   "mae": 0.709,
-   "biais": -0.038,
-   "rmse": 0.908
+   "n": 20943,
+   "mae": 0.698,
+   "biais": -0.107,
+   "rmse": 0.913
   },
   "B_ensemble": {
-   "n": 12904,
-   "mae": 0.677,
-   "biais": 0.037,
-   "rmse": 0.864
+   "n": 17118,
+   "mae": 0.665,
+   "biais": -0.045,
+   "rmse": 0.868
   },
   "B_gfs_global": {
-   "n": 15784,
-   "mae": 0.778,
-   "biais": 0.113,
-   "rmse": 1.006
+   "n": 20943,
+   "mae": 0.779,
+   "biais": -0.015,
+   "rmse": 1.018
   },
   "B_icon_global": {
-   "n": 12904,
-   "mae": 0.79,
-   "biais": -0.068,
-   "rmse": 1.003
+   "n": 17118,
+   "mae": 0.755,
+   "biais": -0.12,
+   "rmse": 0.972
   },
   "B_meteofrance_arpege_world": {
-   "n": 9264,
-   "mae": 0.872,
-   "biais": 0.314,
-   "rmse": 1.103
+   "n": 12262,
+   "mae": 0.857,
+   "biais": 0.143,
+   "rmse": 1.092
   },
   "B_om": {
-   "n": 15784,
-   "mae": 0.709,
-   "biais": -0.038,
-   "rmse": 0.908
+   "n": 20943,
+   "mae": 0.698,
+   "biais": -0.107,
+   "rmse": 0.913
   },
   "B_ukmo_global_deterministic_10km": {
-   "n": 5925,
-   "mae": 0.866,
-   "biais": -0.117,
-   "rmse": 1.17
+   "n": 7812,
+   "mae": 0.751,
+   "biais": -0.034,
+   "rmse": 0.984
   },
   "C_best_match": {
-   "n": 15784,
-   "mae": 0.66,
-   "biais": 0.067,
-   "rmse": 0.847
+   "n": 20943,
+   "mae": 0.656,
+   "biais": -0.0,
+   "rmse": 0.854
   },
   "C_ensemble": {
-   "n": 12904,
-   "mae": 0.63,
-   "biais": 0.152,
-   "rmse": 0.808
+   "n": 17118,
+   "mae": 0.619,
+   "biais": 0.069,
+   "rmse": 0.805
   },
   "C_gfs_global": {
-   "n": 15784,
-   "mae": 0.752,
-   "biais": 0.307,
-   "rmse": 0.967
+   "n": 20943,
+   "mae": 0.723,
+   "biais": 0.148,
+   "rmse": 0.943
   },
   "C_icon_global": {
-   "n": 12904,
-   "mae": 0.712,
-   "biais": 0.012,
-   "rmse": 0.903
+   "n": 17118,
+   "mae": 0.682,
+   "biais": -0.033,
+   "rmse": 0.876
   },
   "C_mediane": {
-   "n": 12904,
-   "mae": 0.638,
-   "biais": 0.134,
-   "rmse": 0.818
+   "n": 17118,
+   "mae": 0.628,
+   "biais": 0.054,
+   "rmse": 0.816
   },
   "C_meteofrance_arpege_world": {
-   "n": 9264,
-   "mae": 0.788,
-   "biais": 0.318,
-   "rmse": 1.008
+   "n": 12262,
+   "mae": 0.766,
+   "biais": 0.208,
+   "rmse": 0.984
   },
   "C_om_rad_hum_vent": {
-   "n": 15784,
-   "mae": 0.66,
-   "biais": 0.067,
-   "rmse": 0.847
+   "n": 20943,
+   "mae": 0.656,
+   "biais": -0.0,
+   "rmse": 0.854
   },
   "C_ukmo_global_deterministic_10km": {
-   "n": 5925,
-   "mae": 0.78,
-   "biais": 0.044,
-   "rmse": 1.032
+   "n": 7812,
+   "mae": 0.703,
+   "biais": 0.082,
+   "rmse": 0.912
   },
   "D_om_rad": {
-   "n": 15784,
-   "mae": 0.675,
-   "biais": 0.174,
-   "rmse": 0.85
+   "n": 20943,
+   "mae": 0.674,
+   "biais": 0.182,
+   "rmse": 0.848
   },
   "E_om_rad_hum": {
-   "n": 15784,
-   "mae": 0.667,
-   "biais": 0.121,
-   "rmse": 0.852
+   "n": 20943,
+   "mae": 0.663,
+   "biais": 0.041,
+   "rmse": 0.858
   },
   "G_rad_voisin": {
-   "n": 12890,
-   "mae": 0.833,
-   "biais": -0.379,
-   "rmse": 1.121
+   "n": 17173,
+   "mae": 0.738,
+   "biais": -0.183,
+   "rmse": 1.008
   },
   "H_melange_temp_ens": {
-   "n": 12904,
-   "mae": 0.638,
-   "biais": 0.121,
-   "rmse": 0.8
+   "n": 17118,
+   "mae": 0.633,
+   "biais": 0.151,
+   "rmse": 0.794
   },
   "F_mesures_completes": {
-   "n": 15782,
+   "n": 20939,
    "mae": 0.027,
-   "biais": -0.01,
-   "rmse": 0.032
+   "biais": -0.012,
+   "rmse": 0.034
   }
  },
  "corrige": {
   "A_temp": {
-   "n": 15784,
-   "mae": 0.874,
-   "biais": -0.118,
-   "rmse": 1.14
+   "n": 20943,
+   "mae": 0.78,
+   "biais": -0.026,
+   "rmse": 0.989
   },
   "B_best_match": {
-   "n": 15784,
-   "mae": 0.907,
-   "biais": -0.154,
-   "rmse": 1.199
+   "n": 20943,
+   "mae": 0.76,
+   "biais": -0.049,
+   "rmse": 0.981
   },
   "B_ensemble": {
-   "n": 12904,
-   "mae": 0.858,
-   "biais": -0.144,
-   "rmse": 1.147
+   "n": 17118,
+   "mae": 0.712,
+   "biais": -0.045,
+   "rmse": 0.925
   },
   "B_gfs_global": {
-   "n": 15784,
-   "mae": 0.906,
-   "biais": -0.153,
-   "rmse": 1.212
+   "n": 20943,
+   "mae": 0.778,
+   "biais": -0.048,
+   "rmse": 1.0
   },
   "B_icon_global": {
-   "n": 12904,
-   "mae": 0.96,
-   "biais": -0.157,
-   "rmse": 1.272
+   "n": 17118,
+   "mae": 0.792,
+   "biais": -0.049,
+   "rmse": 1.013
   },
   "B_meteofrance_arpege_world": {
-   "n": 9264,
-   "mae": 0.934,
-   "biais": -0.139,
-   "rmse": 1.229
+   "n": 12262,
+   "mae": 0.808,
+   "biais": -0.048,
+   "rmse": 1.026
   },
   "B_om": {
-   "n": 15784,
-   "mae": 0.907,
-   "biais": -0.154,
-   "rmse": 1.199
+   "n": 20943,
+   "mae": 0.76,
+   "biais": -0.049,
+   "rmse": 0.981
   },
   "B_ukmo_global_deterministic_10km": {
-   "n": 5925,
-   "mae": 0.988,
-   "biais": -0.184,
-   "rmse": 1.297
+   "n": 7812,
+   "mae": 0.741,
+   "biais": -0.043,
+   "rmse": 0.946
   },
   "C_best_match": {
-   "n": 15784,
-   "mae": 0.833,
-   "biais": -0.137,
-   "rmse": 1.096
+   "n": 20943,
+   "mae": 0.699,
+   "biais": -0.04,
+   "rmse": 0.9
   },
   "C_ensemble": {
-   "n": 12904,
-   "mae": 0.774,
-   "biais": -0.126,
-   "rmse": 1.024
+   "n": 17118,
+   "mae": 0.637,
+   "biais": -0.034,
+   "rmse": 0.822
   },
   "C_gfs_global": {
-   "n": 15784,
-   "mae": 0.818,
-   "biais": -0.134,
-   "rmse": 1.09
+   "n": 20943,
+   "mae": 0.701,
+   "biais": -0.037,
+   "rmse": 0.906
   },
   "C_icon_global": {
-   "n": 12904,
-   "mae": 0.914,
-   "biais": -0.147,
-   "rmse": 1.201
+   "n": 17118,
+   "mae": 0.733,
+   "biais": -0.04,
+   "rmse": 0.935
   },
   "C_mediane": {
-   "n": 12904,
-   "mae": 0.796,
-   "biais": -0.129,
-   "rmse": 1.051
+   "n": 17118,
+   "mae": 0.657,
+   "biais": -0.036,
+   "rmse": 0.848
   },
   "C_meteofrance_arpege_world": {
-   "n": 9264,
-   "mae": 0.89,
-   "biais": -0.132,
-   "rmse": 1.167
+   "n": 12262,
+   "mae": 0.756,
+   "biais": -0.041,
+   "rmse": 0.956
   },
   "C_om_rad_hum_vent": {
-   "n": 15784,
-   "mae": 0.833,
-   "biais": -0.137,
-   "rmse": 1.096
+   "n": 20943,
+   "mae": 0.699,
+   "biais": -0.04,
+   "rmse": 0.9
   },
   "C_ukmo_global_deterministic_10km": {
-   "n": 5925,
-   "mae": 0.934,
-   "biais": -0.162,
-   "rmse": 1.233
+   "n": 7812,
+   "mae": 0.698,
+   "biais": -0.037,
+   "rmse": 0.891
   },
   "D_om_rad": {
-   "n": 15784,
-   "mae": 0.823,
-   "biais": -0.134,
-   "rmse": 1.083
+   "n": 20943,
+   "mae": 0.708,
+   "biais": -0.041,
+   "rmse": 0.897
   },
   "E_om_rad_hum": {
-   "n": 15784,
-   "mae": 0.837,
-   "biais": -0.136,
-   "rmse": 1.098
+   "n": 20943,
+   "mae": 0.711,
+   "biais": -0.041,
+   "rmse": 0.91
   },
   "G_rad_voisin": {
-   "n": 12890,
-   "mae": 1.145,
-   "biais": -0.299,
-   "rmse": 1.5
+   "n": 17173,
+   "mae": 0.862,
+   "biais": -0.092,
+   "rmse": 1.115
   },
   "H_melange_temp_ens": {
-   "n": 12904,
-   "mae": 0.732,
-   "biais": -0.107,
-   "rmse": 0.958
+   "n": 17118,
+   "mae": 0.637,
+   "biais": -0.031,
+   "rmse": 0.815
   }
  },
  "par_station": {
   "A_temp": {
    "Bellevue Bras-Panon": {
-    "n": 1782,
-    "mae": 0.716,
-    "biais": 0.479,
-    "rmse": 0.894
+    "n": 1787,
+    "mae": 0.682,
+    "biais": 0.404,
+    "rmse": 0.839
    },
    "Pont-Mathurin": {
-    "n": 1753,
-    "mae": 0.923,
-    "biais": 0.73,
-    "rmse": 1.072
+    "n": 1758,
+    "mae": 0.691,
+    "biais": 0.333,
+    "rmse": 0.829
    },
    "Plaine des Palmistes": {
-    "n": 1788,
-    "mae": 0.448,
-    "biais": 0.246,
-    "rmse": 0.561
+    "n": 1793,
+    "mae": 0.463,
+    "biais": 0.232,
+    "rmse": 0.572
    },
    "Le Port": {
-    "n": 1774,
-    "mae": 1.138,
-    "biais": -1.095,
-    "rmse": 1.388
+    "n": 1779,
+    "mae": 1.264,
+    "biais": -1.236,
+    "rmse": 1.497
    },
    "Saint-Benoit": {
-    "n": 1755,
-    "mae": 0.611,
-    "biais": -0.116,
-    "rmse": 0.79
+    "n": 1760,
+    "mae": 0.664,
+    "biais": -0.304,
+    "rmse": 0.845
    },
    "Colimacons": {
-    "n": 1743,
-    "mae": 0.433,
-    "biais": 0.205,
-    "rmse": 0.548
+    "n": 1748,
+    "mae": 0.447,
+    "biais": 0.204,
+    "rmse": 0.565
    },
    "Petite-France": {
-    "n": 1783,
-    "mae": 0.925,
-    "biais": 0.885,
-    "rmse": 0.999
+    "n": 1788,
+    "mae": 0.883,
+    "biais": 0.831,
+    "rmse": 0.954
    },
    "Piton-Maido": {
-    "n": 1652,
-    "mae": 2.05,
-    "biais": -2.05,
-    "rmse": 2.228
+    "n": 1657,
+    "mae": 0.977,
+    "biais": -0.904,
+    "rmse": 1.241
    },
-   "Pointe des Trois-Bassins": {
-    "n": 1754,
-    "mae": 0.695,
-    "biais": -0.479,
-    "rmse": 0.925
+   "Gros Piton Sainte-Rose": {
+    "n": 1752,
+    "mae": 0.678,
+    "biais": -0.35,
+    "rmse": 0.866
+   },
+   "Bellecombe-Jacob": {
+    "n": 1648,
+    "mae": 0.973,
+    "biais": -0.868,
+    "rmse": 1.249
+   },
+   "Plaine des Cafres": {
+    "n": 1758,
+    "mae": 0.471,
+    "biais": 0.078,
+    "rmse": 0.6
+   },
+   "Cilaos": {
+    "n": 1715,
+    "mae": 1.202,
+    "biais": 1.179,
+    "rmse": 1.307
    }
   },
   "B_best_match": {
    "Bellevue Bras-Panon": {
-    "n": 1782,
-    "mae": 0.754,
-    "biais": 0.631,
-    "rmse": 0.934
+    "n": 1787,
+    "mae": 0.746,
+    "biais": 0.62,
+    "rmse": 0.929
    },
    "Pont-Mathurin": {
-    "n": 1753,
-    "mae": 0.607,
-    "biais": 0.188,
-    "rmse": 0.751
+    "n": 1758,
+    "mae": 0.574,
+    "biais": 0.052,
+    "rmse": 0.727
    },
    "Plaine des Palmistes": {
-    "n": 1788,
-    "mae": 0.511,
-    "biais": 0.165,
-    "rmse": 0.662
+    "n": 1793,
+    "mae": 0.551,
+    "biais": 0.284,
+    "rmse": 0.707
    },
    "Le Port": {
-    "n": 1774,
-    "mae": 1.334,
-    "biais": -1.317,
-    "rmse": 1.483
+    "n": 1779,
+    "mae": 1.459,
+    "biais": -1.446,
+    "rmse": 1.599
    },
    "Saint-Benoit": {
-    "n": 1755,
-    "mae": 0.448,
-    "biais": -0.019,
-    "rmse": 0.581
+    "n": 1760,
+    "mae": 0.468,
+    "biais": -0.145,
+    "rmse": 0.6
    },
    "Colimacons": {
-    "n": 1743,
-    "mae": 0.675,
-    "biais": 0.523,
-    "rmse": 0.854
+    "n": 1748,
+    "mae": 0.71,
+    "biais": 0.578,
+    "rmse": 0.892
    },
    "Petite-France": {
-    "n": 1783,
-    "mae": 0.991,
-    "biais": 0.944,
-    "rmse": 1.106
+    "n": 1788,
+    "mae": 1.067,
+    "biais": 1.026,
+    "rmse": 1.18
    },
    "Piton-Maido": {
-    "n": 1652,
-    "mae": 2.309,
-    "biais": -2.309,
-    "rmse": 2.495
+    "n": 1657,
+    "mae": 0.869,
+    "biais": -0.64,
+    "rmse": 1.12
    },
-   "Pointe des Trois-Bassins": {
-    "n": 1754,
-    "mae": 0.622,
-    "biais": -0.333,
-    "rmse": 0.798
+   "Gros Piton Sainte-Rose": {
+    "n": 1752,
+    "mae": 0.585,
+    "biais": -0.275,
+    "rmse": 0.752
+   },
+   "Bellecombe-Jacob": {
+    "n": 1648,
+    "mae": 1.118,
+    "biais": -0.942,
+    "rmse": 1.417
+   },
+   "Plaine des Cafres": {
+    "n": 1758,
+    "mae": 0.457,
+    "biais": -0.026,
+    "rmse": 0.595
+   },
+   "Cilaos": {
+    "n": 1715,
+    "mae": 0.523,
+    "biais": 0.222,
+    "rmse": 0.651
    }
   },
   "B_ensemble": {
    "Bellevue Bras-Panon": {
-    "n": 1462,
-    "mae": 0.74,
-    "biais": 0.645,
-    "rmse": 0.948
+    "n": 1467,
+    "mae": 0.732,
+    "biais": 0.634,
+    "rmse": 0.938
    },
    "Pont-Mathurin": {
-    "n": 1433,
-    "mae": 0.574,
-    "biais": -0.092,
-    "rmse": 0.734
+    "n": 1438,
+    "mae": 0.586,
+    "biais": -0.25,
+    "rmse": 0.768
    },
    "Plaine des Palmistes": {
-    "n": 1468,
-    "mae": 0.478,
-    "biais": 0.082,
-    "rmse": 0.645
+    "n": 1473,
+    "mae": 0.511,
+    "biais": 0.229,
+    "rmse": 0.68
    },
    "Le Port": {
-    "n": 1454,
-    "mae": 0.959,
-    "biais": -0.906,
-    "rmse": 1.123
+    "n": 1459,
+    "mae": 1.096,
+    "biais": -1.062,
+    "rmse": 1.255
    },
    "Saint-Benoit": {
-    "n": 1435,
-    "mae": 0.42,
-    "biais": 0.053,
-    "rmse": 0.552
+    "n": 1440,
+    "mae": 0.432,
+    "biais": -0.092,
+    "rmse": 0.559
    },
    "Colimacons": {
-    "n": 1423,
-    "mae": 0.708,
-    "biais": 0.558,
-    "rmse": 0.892
+    "n": 1428,
+    "mae": 0.748,
+    "biais": 0.619,
+    "rmse": 0.93
    },
    "Petite-France": {
-    "n": 1463,
-    "mae": 1.003,
-    "biais": 0.955,
-    "rmse": 1.145
+    "n": 1468,
+    "mae": 1.094,
+    "biais": 1.052,
+    "rmse": 1.229
    },
    "Piton-Maido": {
-    "n": 1332,
-    "mae": 2.281,
-    "biais": -2.281,
-    "rmse": 2.44
+    "n": 1337,
+    "mae": 0.796,
+    "biais": -0.597,
+    "rmse": 1.03
    },
-   "Pointe des Trois-Bassins": {
-    "n": 1434,
-    "mae": 0.661,
-    "biais": -0.486,
-    "rmse": 0.848
+   "Gros Piton Sainte-Rose": {
+    "n": 1432,
+    "mae": 0.598,
+    "biais": -0.35,
+    "rmse": 0.745
+   },
+   "Bellecombe-Jacob": {
+    "n": 1343,
+    "mae": 1.088,
+    "biais": -0.895,
+    "rmse": 1.365
+   },
+   "Plaine des Cafres": {
+    "n": 1438,
+    "mae": 0.418,
+    "biais": -0.066,
+    "rmse": 0.547
+   },
+   "Cilaos": {
+    "n": 1395,
+    "mae": 0.464,
+    "biais": 0.125,
+    "rmse": 0.586
    }
   },
   "B_gfs_global": {
    "Bellevue Bras-Panon": {
-    "n": 1782,
-    "mae": 0.821,
-    "biais": 0.715,
-    "rmse": 1.026
+    "n": 1787,
+    "mae": 0.835,
+    "biais": 0.734,
+    "rmse": 1.039
    },
    "Pont-Mathurin": {
-    "n": 1753,
-    "mae": 0.712,
-    "biais": -0.447,
-    "rmse": 0.935
+    "n": 1758,
+    "mae": 0.744,
+    "biais": -0.525,
+    "rmse": 0.975
    },
    "Plaine des Palmistes": {
-    "n": 1788,
-    "mae": 0.55,
-    "biais": 0.239,
-    "rmse": 0.726
+    "n": 1793,
+    "mae": 0.599,
+    "biais": 0.361,
+    "rmse": 0.778
    },
    "Le Port": {
-    "n": 1774,
-    "mae": 0.965,
-    "biais": -0.8,
-    "rmse": 1.193
+    "n": 1779,
+    "mae": 1.021,
+    "biais": -0.887,
+    "rmse": 1.249
    },
    "Saint-Benoit": {
-    "n": 1755,
-    "mae": 0.542,
-    "biais": -0.191,
-    "rmse": 0.695
+    "n": 1760,
+    "mae": 0.575,
+    "biais": -0.269,
+    "rmse": 0.725
    },
    "Colimacons": {
-    "n": 1743,
-    "mae": 0.65,
-    "biais": 0.409,
-    "rmse": 0.833
+    "n": 1748,
+    "mae": 0.687,
+    "biais": 0.483,
+    "rmse": 0.87
    },
    "Petite-France": {
-    "n": 1783,
-    "mae": 1.033,
-    "biais": 0.975,
-    "rmse": 1.183
+    "n": 1788,
+    "mae": 1.099,
+    "biais": 1.049,
+    "rmse": 1.243
    },
    "Piton-Maido": {
-    "n": 1652,
-    "mae": 2.366,
-    "biais": -2.364,
-    "rmse": 2.55
+    "n": 1657,
+    "mae": 0.954,
+    "biais": -0.756,
+    "rmse": 1.205
    },
-   "Pointe des Trois-Bassins": {
-    "n": 1754,
-    "mae": 0.604,
-    "biais": -0.066,
-    "rmse": 0.754
+   "Gros Piton Sainte-Rose": {
+    "n": 1752,
+    "mae": 0.638,
+    "biais": -0.17,
+    "rmse": 0.803
+   },
+   "Bellecombe-Jacob": {
+    "n": 1648,
+    "mae": 1.132,
+    "biais": -0.875,
+    "rmse": 1.409
+   },
+   "Plaine des Cafres": {
+    "n": 1758,
+    "mae": 0.487,
+    "biais": 0.039,
+    "rmse": 0.631
+   },
+   "Cilaos": {
+    "n": 1715,
+    "mae": 0.581,
+    "biais": 0.127,
+    "rmse": 0.742
    }
   },
   "B_icon_global": {
    "Bellevue Bras-Panon": {
-    "n": 1462,
-    "mae": 0.875,
-    "biais": 0.802,
-    "rmse": 1.091
+    "n": 1467,
+    "mae": 0.854,
+    "biais": 0.776,
+    "rmse": 1.067
    },
    "Pont-Mathurin": {
-    "n": 1433,
-    "mae": 0.664,
-    "biais": -0.141,
-    "rmse": 0.853
+    "n": 1438,
+    "mae": 0.711,
+    "biais": -0.377,
+    "rmse": 0.931
    },
    "Plaine des Palmistes": {
-    "n": 1468,
-    "mae": 0.516,
-    "biais": 0.213,
-    "rmse": 0.67
+    "n": 1473,
+    "mae": 0.564,
+    "biais": 0.347,
+    "rmse": 0.726
    },
    "Le Port": {
-    "n": 1454,
-    "mae": 1.013,
-    "biais": -0.958,
-    "rmse": 1.176
+    "n": 1459,
+    "mae": 1.227,
+    "biais": -1.2,
+    "rmse": 1.38
    },
    "Saint-Benoit": {
-    "n": 1435,
-    "mae": 0.512,
-    "biais": 0.023,
-    "rmse": 0.669
+    "n": 1440,
+    "mae": 0.546,
+    "biais": -0.174,
+    "rmse": 0.686
    },
    "Colimacons": {
-    "n": 1423,
-    "mae": 0.752,
-    "biais": 0.596,
-    "rmse": 0.949
+    "n": 1428,
+    "mae": 0.782,
+    "biais": 0.648,
+    "rmse": 0.979
    },
    "Petite-France": {
-    "n": 1463,
-    "mae": 1.065,
-    "biais": 1.032,
-    "rmse": 1.192
+    "n": 1468,
+    "mae": 1.177,
+    "biais": 1.151,
+    "rmse": 1.297
    },
    "Piton-Maido": {
-    "n": 1332,
-    "mae": 2.559,
-    "biais": -2.556,
-    "rmse": 2.723
+    "n": 1337,
+    "mae": 0.861,
+    "biais": -0.634,
+    "rmse": 1.107
    },
-   "Pointe des Trois-Bassins": {
-    "n": 1434,
-    "mae": 0.811,
-    "biais": -0.629,
-    "rmse": 1.036
+   "Gros Piton Sainte-Rose": {
+    "n": 1432,
+    "mae": 0.709,
+    "biais": -0.214,
+    "rmse": 0.886
+   },
+   "Bellecombe-Jacob": {
+    "n": 1343,
+    "mae": 1.155,
+    "biais": -0.939,
+    "rmse": 1.448
+   },
+   "Plaine des Cafres": {
+    "n": 1438,
+    "mae": 0.479,
+    "biais": -0.19,
+    "rmse": 0.618
+   },
+   "Cilaos": {
+    "n": 1395,
+    "mae": 0.449,
+    "biais": 0.096,
+    "rmse": 0.574
    }
   },
   "B_meteofrance_arpege_world": {
    "Bellevue Bras-Panon": {
-    "n": 1056,
-    "mae": 0.65,
-    "biais": 0.234,
-    "rmse": 0.838
+    "n": 1061,
+    "mae": 0.648,
+    "biais": 0.23,
+    "rmse": 0.833
    },
    "Pont-Mathurin": {
-    "n": 1036,
-    "mae": 0.625,
-    "biais": 0.023,
-    "rmse": 0.79
+    "n": 1041,
+    "mae": 0.62,
+    "biais": -0.111,
+    "rmse": 0.799
    },
    "Plaine des Palmistes": {
-    "n": 1062,
-    "mae": 0.581,
-    "biais": 0.061,
-    "rmse": 0.745
+    "n": 1067,
+    "mae": 0.606,
+    "biais": 0.219,
+    "rmse": 0.774
    },
    "Le Port": {
-    "n": 1053,
-    "mae": 0.968,
-    "biais": -0.9,
-    "rmse": 1.141
+    "n": 1058,
+    "mae": 1.08,
+    "biais": -1.034,
+    "rmse": 1.254
    },
    "Saint-Benoit": {
-    "n": 1029,
-    "mae": 0.552,
-    "biais": 0.136,
-    "rmse": 0.722
+    "n": 1034,
+    "mae": 0.554,
+    "biais": 0.015,
+    "rmse": 0.715
    },
    "Colimacons": {
-    "n": 1017,
-    "mae": 0.985,
-    "biais": 0.872,
-    "rmse": 1.179
+    "n": 1022,
+    "mae": 1.041,
+    "biais": 0.941,
+    "rmse": 1.226
    },
    "Petite-France": {
-    "n": 1057,
-    "mae": 1.086,
-    "biais": 1.013,
-    "rmse": 1.246
+    "n": 1062,
+    "mae": 1.175,
+    "biais": 1.11,
+    "rmse": 1.325
    },
    "Piton-Maido": {
-    "n": 926,
-    "mae": 2.406,
-    "biais": -2.405,
-    "rmse": 2.585
+    "n": 931,
+    "mae": 0.907,
+    "biais": -0.683,
+    "rmse": 1.147
    },
-   "Pointe des Trois-Bassins": {
-    "n": 1028,
-    "mae": 0.714,
-    "biais": -0.528,
-    "rmse": 0.92
+   "Gros Piton Sainte-Rose": {
+    "n": 1026,
+    "mae": 0.835,
+    "biais": -0.631,
+    "rmse": 1.002
+   },
+   "Bellecombe-Jacob": {
+    "n": 939,
+    "mae": 1.248,
+    "biais": -1.044,
+    "rmse": 1.531
+   },
+   "Plaine des Cafres": {
+    "n": 1032,
+    "mae": 0.49,
+    "biais": -0.031,
+    "rmse": 0.628
+   },
+   "Cilaos": {
+    "n": 989,
+    "mae": 0.523,
+    "biais": 0.285,
+    "rmse": 0.649
    }
   },
   "B_om": {
    "Bellevue Bras-Panon": {
-    "n": 1782,
-    "mae": 0.754,
-    "biais": 0.631,
-    "rmse": 0.934
+    "n": 1787,
+    "mae": 0.746,
+    "biais": 0.62,
+    "rmse": 0.929
    },
    "Pont-Mathurin": {
-    "n": 1753,
-    "mae": 0.607,
-    "biais": 0.188,
-    "rmse": 0.751
+    "n": 1758,
+    "mae": 0.574,
+    "biais": 0.052,
+    "rmse": 0.727
    },
    "Plaine des Palmistes": {
-    "n": 1788,
-    "mae": 0.511,
-    "biais": 0.165,
-    "rmse": 0.662
+    "n": 1793,
+    "mae": 0.551,
+    "biais": 0.284,
+    "rmse": 0.707
    },
    "Le Port": {
-    "n": 1774,
-    "mae": 1.334,
-    "biais": -1.317,
-    "rmse": 1.483
+    "n": 1779,
+    "mae": 1.459,
+    "biais": -1.446,
+    "rmse": 1.599
    },
    "Saint-Benoit": {
-    "n": 1755,
-    "mae": 0.448,
-    "biais": -0.019,
-    "rmse": 0.581
+    "n": 1760,
+    "mae": 0.468,
+    "biais": -0.145,
+    "rmse": 0.6
    },
    "Colimacons": {
-    "n": 1743,
-    "mae": 0.675,
-    "biais": 0.523,
-    "rmse": 0.854
+    "n": 1748,
+    "mae": 0.71,
+    "biais": 0.578,
+    "rmse": 0.892
    },
    "Petite-France": {
-    "n": 1783,
-    "mae": 0.991,
-    "biais": 0.944,
-    "rmse": 1.106
+    "n": 1788,
+    "mae": 1.067,
+    "biais": 1.026,
+    "rmse": 1.18
    },
    "Piton-Maido": {
-    "n": 1652,
-    "mae": 2.309,
-    "biais": -2.309,
-    "rmse": 2.495
+    "n": 1657,
+    "mae": 0.869,
+    "biais": -0.64,
+    "rmse": 1.12
    },
-   "Pointe des Trois-Bassins": {
-    "n": 1754,
-    "mae": 0.622,
-    "biais": -0.333,
-    "rmse": 0.798
+   "Gros Piton Sainte-Rose": {
+    "n": 1752,
+    "mae": 0.585,
+    "biais": -0.275,
+    "rmse": 0.752
+   },
+   "Bellecombe-Jacob": {
+    "n": 1648,
+    "mae": 1.118,
+    "biais": -0.942,
+    "rmse": 1.417
+   },
+   "Plaine des Cafres": {
+    "n": 1758,
+    "mae": 0.457,
+    "biais": -0.026,
+    "rmse": 0.595
+   },
+   "Cilaos": {
+    "n": 1715,
+    "mae": 0.523,
+    "biais": 0.222,
+    "rmse": 0.651
    }
   },
   "B_ukmo_global_deterministic_10km": {
    "Bellevue Bras-Panon": {
-    "n": 684,
-    "mae": 0.715,
-    "biais": 0.482,
-    "rmse": 0.918
+    "n": 689,
+    "mae": 0.628,
+    "biais": 0.36,
+    "rmse": 0.819
    },
    "Pont-Mathurin": {
-    "n": 664,
-    "mae": 0.614,
-    "biais": 0.073,
-    "rmse": 0.753
+    "n": 669,
+    "mae": 0.552,
+    "biais": -0.194,
+    "rmse": 0.725
    },
    "Plaine des Palmistes": {
-    "n": 690,
-    "mae": 0.608,
-    "biais": 0.329,
-    "rmse": 0.765
+    "n": 695,
+    "mae": 0.605,
+    "biais": 0.371,
+    "rmse": 0.778
    },
    "Le Port": {
-    "n": 681,
-    "mae": 0.773,
-    "biais": -0.561,
-    "rmse": 0.972
+    "n": 686,
+    "mae": 0.854,
+    "biais": -0.685,
+    "rmse": 1.059
    },
    "Saint-Benoit": {
-    "n": 657,
-    "mae": 0.562,
-    "biais": -0.08,
-    "rmse": 0.718
+    "n": 662,
+    "mae": 0.639,
+    "biais": -0.432,
+    "rmse": 0.787
    },
    "Colimacons": {
-    "n": 653,
-    "mae": 0.813,
-    "biais": 0.585,
-    "rmse": 1.011
+    "n": 658,
+    "mae": 0.823,
+    "biais": 0.501,
+    "rmse": 1.043
    },
    "Petite-France": {
-    "n": 685,
-    "mae": 1.087,
-    "biais": 1.015,
-    "rmse": 1.214
+    "n": 690,
+    "mae": 1.122,
+    "biais": 1.041,
+    "rmse": 1.271
    },
    "Piton-Maido": {
-    "n": 554,
-    "mae": 2.571,
-    "biais": -2.57,
-    "rmse": 2.733
+    "n": 559,
+    "mae": 0.893,
+    "biais": -0.731,
+    "rmse": 1.136
    },
-   "Pointe des Trois-Bassins": {
-    "n": 657,
-    "mae": 1.436,
-    "biais": -1.395,
-    "rmse": 1.664
+   "Gros Piton Sainte-Rose": {
+    "n": 655,
+    "mae": 0.694,
+    "biais": -0.195,
+    "rmse": 0.873
+   },
+   "Bellecombe-Jacob": {
+    "n": 572,
+    "mae": 1.05,
+    "biais": -0.756,
+    "rmse": 1.278
+   },
+   "Plaine des Cafres": {
+    "n": 660,
+    "mae": 0.53,
+    "biais": -0.196,
+    "rmse": 0.693
+   },
+   "Cilaos": {
+    "n": 617,
+    "mae": 0.542,
+    "biais": 0.156,
+    "rmse": 0.677
    }
   },
   "C_best_match": {
    "Bellevue Bras-Panon": {
-    "n": 1782,
-    "mae": 0.792,
-    "biais": 0.708,
-    "rmse": 0.971
+    "n": 1787,
+    "mae": 0.777,
+    "biais": 0.685,
+    "rmse": 0.958
    },
    "Pont-Mathurin": {
-    "n": 1753,
-    "mae": 0.563,
-    "biais": 0.208,
-    "rmse": 0.709
+    "n": 1758,
+    "mae": 0.531,
+    "biais": 0.083,
+    "rmse": 0.682
    },
    "Plaine des Palmistes": {
-    "n": 1788,
-    "mae": 0.479,
-    "biais": 0.11,
-    "rmse": 0.622
+    "n": 1793,
+    "mae": 0.502,
+    "biais": 0.192,
+    "rmse": 0.647
    },
    "Le Port": {
-    "n": 1774,
-    "mae": 1.227,
-    "biais": -1.21,
-    "rmse": 1.375
+    "n": 1779,
+    "mae": 1.348,
+    "biais": -1.334,
+    "rmse": 1.487
    },
    "Saint-Benoit": {
-    "n": 1755,
-    "mae": 0.46,
-    "biais": -0.076,
-    "rmse": 0.586
+    "n": 1760,
+    "mae": 0.488,
+    "biais": -0.196,
+    "rmse": 0.617
    },
    "Colimacons": {
-    "n": 1743,
-    "mae": 0.618,
-    "biais": 0.45,
-    "rmse": 0.791
+    "n": 1748,
+    "mae": 0.634,
+    "biais": 0.477,
+    "rmse": 0.81
    },
    "Petite-France": {
-    "n": 1783,
-    "mae": 0.815,
-    "biais": 0.756,
-    "rmse": 0.925
+    "n": 1788,
+    "mae": 0.859,
+    "biais": 0.806,
+    "rmse": 0.968
    },
    "Piton-Maido": {
-    "n": 1652,
-    "mae": 2.048,
-    "biais": -2.047,
-    "rmse": 2.228
+    "n": 1657,
+    "mae": 0.801,
+    "biais": -0.574,
+    "rmse": 1.023
    },
-   "Pointe des Trois-Bassins": {
-    "n": 1754,
-    "mae": 0.566,
-    "biais": -0.263,
-    "rmse": 0.733
+   "Gros Piton Sainte-Rose": {
+    "n": 1752,
+    "mae": 0.511,
+    "biais": -0.16,
+    "rmse": 0.666
+   },
+   "Bellecombe-Jacob": {
+    "n": 1648,
+    "mae": 0.959,
+    "biais": -0.737,
+    "rmse": 1.224
+   },
+   "Plaine des Cafres": {
+    "n": 1758,
+    "mae": 0.45,
+    "biais": -0.118,
+    "rmse": 0.592
+   },
+   "Cilaos": {
+    "n": 1715,
+    "mae": 0.536,
+    "biais": 0.315,
+    "rmse": 0.659
    }
   },
   "C_ensemble": {
    "Bellevue Bras-Panon": {
-    "n": 1462,
-    "mae": 0.772,
-    "biais": 0.702,
-    "rmse": 0.97
+    "n": 1467,
+    "mae": 0.756,
+    "biais": 0.679,
+    "rmse": 0.954
    },
    "Pont-Mathurin": {
-    "n": 1433,
-    "mae": 0.536,
-    "biais": 0.085,
-    "rmse": 0.678
+    "n": 1438,
+    "mae": 0.52,
+    "biais": -0.041,
+    "rmse": 0.672
    },
    "Plaine des Palmistes": {
-    "n": 1468,
-    "mae": 0.457,
-    "biais": 0.004,
-    "rmse": 0.61
+    "n": 1473,
+    "mae": 0.465,
+    "biais": 0.092,
+    "rmse": 0.621
    },
    "Le Port": {
-    "n": 1454,
-    "mae": 0.94,
-    "biais": -0.891,
-    "rmse": 1.098
+    "n": 1459,
+    "mae": 1.048,
+    "biais": -1.016,
+    "rmse": 1.203
    },
    "Saint-Benoit": {
-    "n": 1435,
-    "mae": 0.436,
-    "biais": -0.089,
-    "rmse": 0.562
+    "n": 1440,
+    "mae": 0.465,
+    "biais": -0.204,
+    "rmse": 0.594
    },
    "Colimacons": {
-    "n": 1423,
-    "mae": 0.621,
-    "biais": 0.454,
-    "rmse": 0.789
+    "n": 1428,
+    "mae": 0.635,
+    "biais": 0.479,
+    "rmse": 0.804
    },
    "Petite-France": {
-    "n": 1463,
-    "mae": 0.796,
-    "biais": 0.737,
-    "rmse": 0.923
+    "n": 1468,
+    "mae": 0.835,
+    "biais": 0.78,
+    "rmse": 0.96
    },
    "Piton-Maido": {
-    "n": 1332,
-    "mae": 1.931,
-    "biais": -1.93,
-    "rmse": 2.092
+    "n": 1337,
+    "mae": 0.737,
+    "biais": -0.54,
+    "rmse": 0.943
    },
-   "Pointe des Trois-Bassins": {
-    "n": 1434,
-    "mae": 0.569,
-    "biais": -0.36,
-    "rmse": 0.737
+   "Gros Piton Sainte-Rose": {
+    "n": 1432,
+    "mae": 0.489,
+    "biais": -0.174,
+    "rmse": 0.628
+   },
+   "Bellecombe-Jacob": {
+    "n": 1343,
+    "mae": 0.838,
+    "biais": -0.552,
+    "rmse": 1.059
+   },
+   "Plaine des Cafres": {
+    "n": 1438,
+    "mae": 0.416,
+    "biais": -0.167,
+    "rmse": 0.55
+   },
+   "Cilaos": {
+    "n": 1395,
+    "mae": 0.44,
+    "biais": 0.171,
+    "rmse": 0.556
    }
   },
   "C_gfs_global": {
    "Bellevue Bras-Panon": {
-    "n": 1782,
-    "mae": 0.814,
-    "biais": 0.746,
-    "rmse": 1.009
+    "n": 1787,
+    "mae": 0.84,
+    "biais": 0.781,
+    "rmse": 1.035
    },
    "Pont-Mathurin": {
-    "n": 1753,
-    "mae": 0.594,
-    "biais": -0.223,
-    "rmse": 0.781
+    "n": 1758,
+    "mae": 0.597,
+    "biais": -0.261,
+    "rmse": 0.789
    },
    "Plaine des Palmistes": {
-    "n": 1788,
-    "mae": 0.504,
-    "biais": 0.113,
-    "rmse": 0.671
+    "n": 1793,
+    "mae": 0.529,
+    "biais": 0.209,
+    "rmse": 0.702
    },
    "Le Port": {
-    "n": 1774,
-    "mae": 0.984,
-    "biais": -0.798,
-    "rmse": 1.226
+    "n": 1779,
+    "mae": 1.001,
+    "biais": -0.827,
+    "rmse": 1.244
    },
    "Saint-Benoit": {
-    "n": 1755,
-    "mae": 0.552,
-    "biais": -0.293,
-    "rmse": 0.701
+    "n": 1760,
+    "mae": 0.568,
+    "biais": -0.324,
+    "rmse": 0.717
    },
    "Colimacons": {
-    "n": 1743,
-    "mae": 0.585,
-    "biais": 0.293,
-    "rmse": 0.757
+    "n": 1748,
+    "mae": 0.609,
+    "biais": 0.349,
+    "rmse": 0.785
    },
    "Petite-France": {
-    "n": 1783,
-    "mae": 0.857,
-    "biais": 0.785,
-    "rmse": 0.993
+    "n": 1788,
+    "mae": 0.899,
+    "biais": 0.833,
+    "rmse": 1.035
    },
    "Piton-Maido": {
-    "n": 1652,
-    "mae": 2.006,
-    "biais": -2.002,
-    "rmse": 2.201
+    "n": 1657,
+    "mae": 0.858,
+    "biais": -0.617,
+    "rmse": 1.086
    },
-   "Pointe des Trois-Bassins": {
-    "n": 1754,
-    "mae": 0.534,
-    "biais": 0.042,
-    "rmse": 0.674
+   "Gros Piton Sainte-Rose": {
+    "n": 1752,
+    "mae": 0.557,
+    "biais": -0.121,
+    "rmse": 0.712
+   },
+   "Bellecombe-Jacob": {
+    "n": 1648,
+    "mae": 0.935,
+    "biais": -0.602,
+    "rmse": 1.168
+   },
+   "Plaine des Cafres": {
+    "n": 1758,
+    "mae": 0.473,
+    "biais": -0.072,
+    "rmse": 0.622
+   },
+   "Cilaos": {
+    "n": 1715,
+    "mae": 0.557,
+    "biais": 0.122,
+    "rmse": 0.721
    }
   },
   "C_icon_global": {
    "Bellevue Bras-Panon": {
-    "n": 1462,
-    "mae": 0.925,
-    "biais": 0.886,
-    "rmse": 1.122
+    "n": 1467,
+    "mae": 0.898,
+    "biais": 0.85,
+    "rmse": 1.095
    },
    "Pont-Mathurin": {
-    "n": 1433,
-    "mae": 0.612,
-    "biais": -0.008,
-    "rmse": 0.791
+    "n": 1438,
+    "mae": 0.64,
+    "biais": -0.218,
+    "rmse": 0.844
    },
    "Plaine des Palmistes": {
-    "n": 1468,
-    "mae": 0.485,
-    "biais": 0.163,
-    "rmse": 0.626
+    "n": 1473,
+    "mae": 0.503,
+    "biais": 0.228,
+    "rmse": 0.65
    },
    "Le Port": {
-    "n": 1454,
-    "mae": 1.101,
-    "biais": -1.072,
-    "rmse": 1.248
+    "n": 1459,
+    "mae": 1.317,
+    "biais": -1.303,
+    "rmse": 1.452
    },
    "Saint-Benoit": {
-    "n": 1435,
-    "mae": 0.505,
-    "biais": -0.032,
-    "rmse": 0.653
+    "n": 1440,
+    "mae": 0.55,
+    "biais": -0.212,
+    "rmse": 0.693
    },
    "Colimacons": {
-    "n": 1423,
-    "mae": 0.672,
+    "n": 1428,
+    "mae": 0.67,
     "biais": 0.484,
-    "rmse": 0.853
+    "rmse": 0.852
    },
    "Petite-France": {
-    "n": 1463,
-    "mae": 0.951,
-    "biais": 0.92,
-    "rmse": 1.068
+    "n": 1468,
+    "mae": 0.983,
+    "biais": 0.956,
+    "rmse": 1.097
    },
    "Piton-Maido": {
-    "n": 1332,
-    "mae": 2.369,
-    "biais": -2.366,
-    "rmse": 2.522
+    "n": 1337,
+    "mae": 0.836,
+    "biais": -0.673,
+    "rmse": 1.061
    },
-   "Pointe des Trois-Bassins": {
-    "n": 1434,
-    "mae": 0.716,
-    "biais": -0.489,
-    "rmse": 0.931
+   "Gros Piton Sainte-Rose": {
+    "n": 1432,
+    "mae": 0.601,
+    "biais": 0.042,
+    "rmse": 0.761
+   },
+   "Bellecombe-Jacob": {
+    "n": 1343,
+    "mae": 0.907,
+    "biais": -0.601,
+    "rmse": 1.143
+   },
+   "Plaine des Cafres": {
+    "n": 1438,
+    "mae": 0.472,
+    "biais": -0.242,
+    "rmse": 0.604
+   },
+   "Cilaos": {
+    "n": 1395,
+    "mae": 0.412,
+    "biais": 0.106,
+    "rmse": 0.525
    }
   },
   "C_mediane": {
    "Bellevue Bras-Panon": {
-    "n": 1462,
-    "mae": 0.795,
-    "biais": 0.736,
-    "rmse": 0.986
+    "n": 1467,
+    "mae": 0.781,
+    "biais": 0.716,
+    "rmse": 0.973
    },
    "Pont-Mathurin": {
-    "n": 1433,
-    "mae": 0.55,
-    "biais": 0.117,
-    "rmse": 0.698
+    "n": 1438,
+    "mae": 0.529,
+    "biais": -0.01,
+    "rmse": 0.686
    },
    "Plaine des Palmistes": {
-    "n": 1468,
-    "mae": 0.454,
-    "biais": 0.044,
-    "rmse": 0.602
+    "n": 1473,
+    "mae": 0.468,
+    "biais": 0.135,
+    "rmse": 0.621
    },
    "Le Port": {
-    "n": 1454,
-    "mae": 1.044,
-    "biais": -1.01,
-    "rmse": 1.194
+    "n": 1459,
+    "mae": 1.162,
+    "biais": -1.139,
+    "rmse": 1.306
    },
    "Saint-Benoit": {
-    "n": 1435,
-    "mae": 0.434,
-    "biais": -0.097,
-    "rmse": 0.566
+    "n": 1440,
+    "mae": 0.465,
+    "biais": -0.215,
+    "rmse": 0.598
    },
    "Colimacons": {
-    "n": 1423,
-    "mae": 0.612,
-    "biais": 0.424,
-    "rmse": 0.782
+    "n": 1428,
+    "mae": 0.628,
+    "biais": 0.454,
+    "rmse": 0.801
    },
    "Petite-France": {
-    "n": 1463,
-    "mae": 0.824,
-    "biais": 0.772,
-    "rmse": 0.942
+    "n": 1468,
+    "mae": 0.868,
+    "biais": 0.818,
+    "rmse": 0.985
    },
    "Piton-Maido": {
-    "n": 1332,
-    "mae": 1.994,
-    "biais": -1.994,
-    "rmse": 2.156
+    "n": 1337,
+    "mae": 0.75,
+    "biais": -0.555,
+    "rmse": 0.962
    },
-   "Pointe des Trois-Bassins": {
-    "n": 1434,
-    "mae": 0.547,
-    "biais": -0.313,
-    "rmse": 0.712
+   "Gros Piton Sainte-Rose": {
+    "n": 1432,
+    "mae": 0.486,
+    "biais": -0.134,
+    "rmse": 0.631
+   },
+   "Bellecombe-Jacob": {
+    "n": 1343,
+    "mae": 0.866,
+    "biais": -0.603,
+    "rmse": 1.094
+   },
+   "Plaine des Cafres": {
+    "n": 1438,
+    "mae": 0.425,
+    "biais": -0.169,
+    "rmse": 0.559
+   },
+   "Cilaos": {
+    "n": 1395,
+    "mae": 0.46,
+    "biais": 0.184,
+    "rmse": 0.575
    }
   },
   "C_meteofrance_arpege_world": {
    "Bellevue Bras-Panon": {
-    "n": 1056,
-    "mae": 0.628,
-    "biais": 0.181,
-    "rmse": 0.806
+    "n": 1061,
+    "mae": 0.622,
+    "biais": 0.151,
+    "rmse": 0.795
    },
    "Pont-Mathurin": {
-    "n": 1036,
-    "mae": 0.601,
-    "biais": 0.152,
-    "rmse": 0.754
+    "n": 1041,
+    "mae": 0.585,
+    "biais": 0.044,
+    "rmse": 0.742
    },
    "Plaine des Palmistes": {
-    "n": 1062,
-    "mae": 0.573,
-    "biais": 0.073,
-    "rmse": 0.735
+    "n": 1067,
+    "mae": 0.587,
+    "biais": 0.175,
+    "rmse": 0.756
    },
    "Le Port": {
-    "n": 1053,
-    "mae": 0.922,
-    "biais": -0.844,
-    "rmse": 1.089
+    "n": 1058,
+    "mae": 1.024,
+    "biais": -0.969,
+    "rmse": 1.193
    },
    "Saint-Benoit": {
-    "n": 1029,
-    "mae": 0.55,
-    "biais": 0.003,
-    "rmse": 0.707
+    "n": 1034,
+    "mae": 0.571,
+    "biais": -0.103,
+    "rmse": 0.724
    },
    "Colimacons": {
-    "n": 1017,
-    "mae": 1.0,
-    "biais": 0.908,
-    "rmse": 1.183
+    "n": 1022,
+    "mae": 1.034,
+    "biais": 0.949,
+    "rmse": 1.212
    },
    "Petite-France": {
-    "n": 1057,
-    "mae": 0.947,
-    "biais": 0.86,
-    "rmse": 1.104
+    "n": 1062,
+    "mae": 0.994,
+    "biais": 0.911,
+    "rmse": 1.146
    },
    "Piton-Maido": {
-    "n": 926,
-    "mae": 2.258,
-    "biais": -2.257,
-    "rmse": 2.435
+    "n": 931,
+    "mae": 0.895,
+    "biais": -0.691,
+    "rmse": 1.118
    },
-   "Pointe des Trois-Bassins": {
-    "n": 1028,
-    "mae": 0.683,
-    "biais": -0.498,
-    "rmse": 0.884
+   "Gros Piton Sainte-Rose": {
+    "n": 1026,
+    "mae": 0.738,
+    "biais": -0.515,
+    "rmse": 0.907
+   },
+   "Bellecombe-Jacob": {
+    "n": 939,
+    "mae": 1.078,
+    "biais": -0.821,
+    "rmse": 1.317
+   },
+   "Plaine des Cafres": {
+    "n": 1032,
+    "mae": 0.464,
+    "biais": -0.078,
+    "rmse": 0.6
+   },
+   "Cilaos": {
+    "n": 989,
+    "mae": 0.509,
+    "biais": 0.319,
+    "rmse": 0.633
    }
   },
   "C_om_rad_hum_vent": {
    "Bellevue Bras-Panon": {
-    "n": 1782,
-    "mae": 0.792,
-    "biais": 0.708,
-    "rmse": 0.971
+    "n": 1787,
+    "mae": 0.777,
+    "biais": 0.685,
+    "rmse": 0.958
    },
    "Pont-Mathurin": {
-    "n": 1753,
-    "mae": 0.563,
-    "biais": 0.208,
-    "rmse": 0.709
+    "n": 1758,
+    "mae": 0.531,
+    "biais": 0.083,
+    "rmse": 0.682
    },
    "Plaine des Palmistes": {
-    "n": 1788,
-    "mae": 0.479,
-    "biais": 0.11,
-    "rmse": 0.622
+    "n": 1793,
+    "mae": 0.502,
+    "biais": 0.192,
+    "rmse": 0.647
    },
    "Le Port": {
-    "n": 1774,
-    "mae": 1.227,
-    "biais": -1.21,
-    "rmse": 1.375
+    "n": 1779,
+    "mae": 1.348,
+    "biais": -1.334,
+    "rmse": 1.487
    },
    "Saint-Benoit": {
-    "n": 1755,
-    "mae": 0.46,
-    "biais": -0.076,
-    "rmse": 0.586
+    "n": 1760,
+    "mae": 0.488,
+    "biais": -0.196,
+    "rmse": 0.617
    },
    "Colimacons": {
-    "n": 1743,
-    "mae": 0.618,
-    "biais": 0.45,
-    "rmse": 0.791
+    "n": 1748,
+    "mae": 0.634,
+    "biais": 0.477,
+    "rmse": 0.81
    },
    "Petite-France": {
-    "n": 1783,
-    "mae": 0.815,
-    "biais": 0.756,
-    "rmse": 0.925
+    "n": 1788,
+    "mae": 0.859,
+    "biais": 0.806,
+    "rmse": 0.968
    },
    "Piton-Maido": {
-    "n": 1652,
-    "mae": 2.048,
-    "biais": -2.047,
-    "rmse": 2.228
+    "n": 1657,
+    "mae": 0.801,
+    "biais": -0.574,
+    "rmse": 1.023
    },
-   "Pointe des Trois-Bassins": {
-    "n": 1754,
-    "mae": 0.566,
-    "biais": -0.263,
-    "rmse": 0.733
+   "Gros Piton Sainte-Rose": {
+    "n": 1752,
+    "mae": 0.511,
+    "biais": -0.16,
+    "rmse": 0.666
+   },
+   "Bellecombe-Jacob": {
+    "n": 1648,
+    "mae": 0.959,
+    "biais": -0.737,
+    "rmse": 1.224
+   },
+   "Plaine des Cafres": {
+    "n": 1758,
+    "mae": 0.45,
+    "biais": -0.118,
+    "rmse": 0.592
+   },
+   "Cilaos": {
+    "n": 1715,
+    "mae": 0.536,
+    "biais": 0.315,
+    "rmse": 0.659
    }
   },
   "C_ukmo_global_deterministic_10km": {
    "Bellevue Bras-Panon": {
-    "n": 684,
-    "mae": 0.708,
-    "biais": 0.525,
-    "rmse": 0.905
+    "n": 689,
+    "mae": 0.635,
+    "biais": 0.418,
+    "rmse": 0.821
    },
    "Pont-Mathurin": {
-    "n": 664,
-    "mae": 0.592,
-    "biais": 0.117,
-    "rmse": 0.72
+    "n": 669,
+    "mae": 0.523,
+    "biais": -0.139,
+    "rmse": 0.696
    },
    "Plaine des Palmistes": {
-    "n": 690,
-    "mae": 0.576,
-    "biais": 0.263,
-    "rmse": 0.724
+    "n": 695,
+    "mae": 0.564,
+    "biais": 0.256,
+    "rmse": 0.719
    },
    "Le Port": {
-    "n": 681,
-    "mae": 0.714,
-    "biais": -0.445,
-    "rmse": 0.899
+    "n": 686,
+    "mae": 0.808,
+    "biais": -0.562,
+    "rmse": 1.003
    },
    "Saint-Benoit": {
-    "n": 657,
-    "mae": 0.546,
-    "biais": -0.126,
-    "rmse": 0.694
+    "n": 662,
+    "mae": 0.662,
+    "biais": -0.493,
+    "rmse": 0.817
    },
    "Colimacons": {
-    "n": 653,
-    "mae": 0.772,
-    "biais": 0.514,
-    "rmse": 0.967
+    "n": 658,
+    "mae": 0.76,
+    "biais": 0.393,
+    "rmse": 0.973
    },
    "Petite-France": {
-    "n": 685,
-    "mae": 1.02,
-    "biais": 0.943,
+    "n": 690,
+    "mae": 1.006,
+    "biais": 0.914,
     "rmse": 1.144
    },
    "Piton-Maido": {
-    "n": 554,
-    "mae": 2.414,
-    "biais": -2.413,
-    "rmse": 2.577
+    "n": 559,
+    "mae": 0.83,
+    "biais": -0.638,
+    "rmse": 1.06
    },
-   "Pointe des Trois-Bassins": {
-    "n": 657,
-    "mae": 1.33,
-    "biais": -1.279,
-    "rmse": 1.6
+   "Gros Piton Sainte-Rose": {
+    "n": 655,
+    "mae": 0.658,
+    "biais": -0.126,
+    "rmse": 0.837
+   },
+   "Bellecombe-Jacob": {
+    "n": 572,
+    "mae": 0.942,
+    "biais": -0.613,
+    "rmse": 1.143
+   },
+   "Plaine des Cafres": {
+    "n": 660,
+    "mae": 0.507,
+    "biais": -0.205,
+    "rmse": 0.676
+   },
+   "Cilaos": {
+    "n": 617,
+    "mae": 0.517,
+    "biais": 0.142,
+    "rmse": 0.658
    }
   },
   "D_om_rad": {
    "Bellevue Bras-Panon": {
-    "n": 1782,
-    "mae": 0.74,
-    "biais": 0.637,
-    "rmse": 0.912
+    "n": 1787,
+    "mae": 0.709,
+    "biais": 0.591,
+    "rmse": 0.88
    },
    "Pont-Mathurin": {
-    "n": 1753,
-    "mae": 0.629,
-    "biais": 0.339,
-    "rmse": 0.775
+    "n": 1758,
+    "mae": 0.566,
+    "biais": 0.17,
+    "rmse": 0.709
    },
    "Plaine des Palmistes": {
-    "n": 1788,
-    "mae": 0.455,
-    "biais": 0.19,
-    "rmse": 0.584
+    "n": 1793,
+    "mae": 0.471,
+    "biais": 0.24,
+    "rmse": 0.6
    },
    "Le Port": {
-    "n": 1774,
-    "mae": 1.081,
-    "biais": -1.06,
-    "rmse": 1.262
+    "n": 1779,
+    "mae": 1.197,
+    "biais": -1.182,
+    "rmse": 1.361
    },
    "Saint-Benoit": {
-    "n": 1755,
-    "mae": 0.491,
-    "biais": -0.263,
-    "rmse": 0.642
+    "n": 1760,
+    "mae": 0.556,
+    "biais": -0.389,
+    "rmse": 0.705
    },
    "Colimacons": {
-    "n": 1743,
-    "mae": 0.57,
-    "biais": 0.408,
-    "rmse": 0.727
+    "n": 1748,
+    "mae": 0.575,
+    "biais": 0.417,
+    "rmse": 0.732
    },
    "Petite-France": {
-    "n": 1783,
-    "mae": 0.857,
-    "biais": 0.807,
-    "rmse": 0.939
+    "n": 1788,
+    "mae": 0.87,
+    "biais": 0.823,
+    "rmse": 0.953
    },
    "Piton-Maido": {
-    "n": 1652,
-    "mae": 2.094,
-    "biais": -2.093,
-    "rmse": 2.248
+    "n": 1657,
+    "mae": 0.86,
+    "biais": -0.753,
+    "rmse": 1.095
    },
-   "Pointe des Trois-Bassins": {
-    "n": 1754,
-    "mae": 0.565,
-    "biais": -0.306,
-    "rmse": 0.747
+   "Gros Piton Sainte-Rose": {
+    "n": 1752,
+    "mae": 0.561,
+    "biais": -0.302,
+    "rmse": 0.734
+   },
+   "Bellecombe-Jacob": {
+    "n": 1648,
+    "mae": 0.955,
+    "biais": -0.837,
+    "rmse": 1.218
+   },
+   "Plaine des Cafres": {
+    "n": 1758,
+    "mae": 0.418,
+    "biais": -0.037,
+    "rmse": 0.547
+   },
+   "Cilaos": {
+    "n": 1715,
+    "mae": 0.781,
+    "biais": 0.676,
+    "rmse": 0.877
    }
   },
   "E_om_rad_hum": {
    "Bellevue Bras-Panon": {
-    "n": 1782,
-    "mae": 0.785,
-    "biais": 0.705,
-    "rmse": 0.962
+    "n": 1787,
+    "mae": 0.779,
+    "biais": 0.697,
+    "rmse": 0.958
    },
    "Pont-Mathurin": {
-    "n": 1753,
-    "mae": 0.619,
-    "biais": 0.294,
-    "rmse": 0.773
+    "n": 1758,
+    "mae": 0.589,
+    "biais": 0.197,
+    "rmse": 0.741
    },
    "Plaine des Palmistes": {
-    "n": 1788,
-    "mae": 0.462,
-    "biais": 0.082,
-    "rmse": 0.602
+    "n": 1793,
+    "mae": 0.481,
+    "biais": 0.167,
+    "rmse": 0.623
    },
    "Le Port": {
-    "n": 1774,
-    "mae": 1.242,
-    "biais": -1.226,
-    "rmse": 1.4
+    "n": 1779,
+    "mae": 1.32,
+    "biais": -1.306,
+    "rmse": 1.47
    },
    "Saint-Benoit": {
-    "n": 1755,
-    "mae": 0.471,
-    "biais": -0.21,
-    "rmse": 0.607
+    "n": 1760,
+    "mae": 0.509,
+    "biais": -0.302,
+    "rmse": 0.647
    },
    "Colimacons": {
-    "n": 1743,
-    "mae": 0.617,
-    "biais": 0.468,
-    "rmse": 0.783
+    "n": 1748,
+    "mae": 0.638,
+    "biais": 0.501,
+    "rmse": 0.806
    },
    "Petite-France": {
-    "n": 1783,
-    "mae": 0.811,
-    "biais": 0.756,
-    "rmse": 0.911
+    "n": 1788,
+    "mae": 0.852,
+    "biais": 0.802,
+    "rmse": 0.951
    },
    "Piton-Maido": {
-    "n": 1652,
-    "mae": 2.036,
-    "biais": -2.035,
-    "rmse": 2.21
+    "n": 1657,
+    "mae": 0.81,
+    "biais": -0.618,
+    "rmse": 1.033
    },
-   "Pointe des Trois-Bassins": {
-    "n": 1754,
-    "mae": 0.564,
-    "biais": -0.187,
-    "rmse": 0.73
+   "Gros Piton Sainte-Rose": {
+    "n": 1752,
+    "mae": 0.542,
+    "biais": -0.272,
+    "rmse": 0.703
+   },
+   "Bellecombe-Jacob": {
+    "n": 1648,
+    "mae": 0.981,
+    "biais": -0.798,
+    "rmse": 1.249
+   },
+   "Plaine des Cafres": {
+    "n": 1758,
+    "mae": 0.438,
+    "biais": -0.076,
+    "rmse": 0.578
+   },
+   "Cilaos": {
+    "n": 1715,
+    "mae": 0.611,
+    "biais": 0.44,
+    "rmse": 0.727
    }
   },
   "G_rad_voisin": {
    "Bellevue Bras-Panon": {
-    "n": 1782,
-    "mae": 1.045,
-    "biais": 1.015,
-    "rmse": 1.241
+    "n": 1787,
+    "mae": 0.892,
+    "biais": 0.835,
+    "rmse": 1.082
    },
    "Pont-Mathurin": {
     "n": 1306,
-    "mae": 0.588,
-    "biais": 0.175,
-    "rmse": 0.72
+    "mae": 0.532,
+    "biais": -0.074,
+    "rmse": 0.685
    },
    "Plaine des Palmistes": {
-    "n": 1786,
-    "mae": 0.849,
-    "biais": 0.77,
-    "rmse": 1.006
+    "n": 1790,
+    "mae": 0.747,
+    "biais": 0.64,
+    "rmse": 0.9
    },
    "Le Port": {
-    "n": 1774,
-    "mae": 1.497,
-    "biais": -1.493,
-    "rmse": 1.665
+    "n": 1779,
+    "mae": 1.946,
+    "biais": -1.946,
+    "rmse": 2.087
    },
    "Saint-Benoit": {
     "n": 1274,
-    "mae": 0.435,
-    "biais": 0.065,
-    "rmse": 0.575
+    "mae": 0.43,
+    "biais": -0.18,
+    "rmse": 0.547
    },
    "Colimacons": {
     "n": 1141,
-    "mae": 0.713,
-    "biais": 0.654,
-    "rmse": 0.835
+    "mae": 0.584,
+    "biais": 0.508,
+    "rmse": 0.696
    },
    "Petite-France": {
     "n": 422,
-    "mae": 1.071,
-    "biais": 1.054,
-    "rmse": 1.141
+    "mae": 0.977,
+    "biais": 0.957,
+    "rmse": 1.04
    },
    "Piton-Maido": {
-    "n": 1652,
-    "mae": 2.904,
-    "biais": -2.904,
-    "rmse": 3.056
+    "n": 1657,
+    "mae": 1.114,
+    "biais": -1.051,
+    "rmse": 1.384
    },
-   "Pointe des Trois-Bassins": {
-    "n": 1753,
-    "mae": 0.762,
-    "biais": -0.627,
-    "rmse": 0.969
+   "Gros Piton Sainte-Rose": {
+    "n": 1253,
+    "mae": 0.521,
+    "biais": -0.011,
+    "rmse": 0.671
+   },
+   "Bellecombe-Jacob": {
+    "n": 1648,
+    "mae": 0.933,
+    "biais": -0.671,
+    "rmse": 1.192
+   },
+   "Plaine des Cafres": {
+    "n": 1504,
+    "mae": 0.445,
+    "biais": 0.121,
+    "rmse": 0.567
+   },
+   "Cilaos": {
+    "n": 1612,
+    "mae": 0.861,
+    "biais": 0.784,
+    "rmse": 0.962
    }
   },
   "H_melange_temp_ens": {
    "Bellevue Bras-Panon": {
-    "n": 1462,
-    "mae": 0.685,
-    "biais": 0.597,
-    "rmse": 0.86
+    "n": 1467,
+    "mae": 0.631,
+    "biais": 0.518,
+    "rmse": 0.79
    },
    "Pont-Mathurin": {
-    "n": 1433,
-    "mae": 0.682,
-    "biais": 0.564,
-    "rmse": 0.8
+    "n": 1438,
+    "mae": 0.55,
+    "biais": 0.339,
+    "rmse": 0.659
    },
    "Plaine des Palmistes": {
-    "n": 1468,
-    "mae": 0.372,
-    "biais": 0.026,
-    "rmse": 0.495
+    "n": 1473,
+    "mae": 0.362,
+    "biais": 0.041,
+    "rmse": 0.482
    },
    "Le Port": {
-    "n": 1454,
-    "mae": 1.065,
-    "biais": -1.044,
-    "rmse": 1.238
+    "n": 1459,
+    "mae": 1.185,
+    "biais": -1.174,
+    "rmse": 1.35
    },
    "Saint-Benoit": {
-    "n": 1435,
-    "mae": 0.393,
-    "biais": -0.066,
-    "rmse": 0.519
+    "n": 1440,
+    "mae": 0.44,
+    "biais": -0.217,
+    "rmse": 0.568
    },
    "Colimacons": {
-    "n": 1423,
-    "mae": 0.424,
-    "biais": 0.205,
-    "rmse": 0.542
+    "n": 1428,
+    "mae": 0.417,
+    "biais": 0.19,
+    "rmse": 0.534
    },
    "Petite-France": {
-    "n": 1463,
-    "mae": 0.771,
-    "biais": 0.728,
-    "rmse": 0.866
+    "n": 1468,
+    "mae": 0.74,
+    "biais": 0.691,
+    "rmse": 0.828
    },
    "Piton-Maido": {
-    "n": 1332,
-    "mae": 1.698,
-    "biais": -1.698,
-    "rmse": 1.851
+    "n": 1337,
+    "mae": 0.78,
+    "biais": -0.693,
+    "rmse": 0.993
    },
-   "Pointe des Trois-Bassins": {
-    "n": 1434,
-    "mae": 0.57,
-    "biais": -0.41,
-    "rmse": 0.739
+   "Gros Piton Sainte-Rose": {
+    "n": 1432,
+    "mae": 0.499,
+    "biais": -0.285,
+    "rmse": 0.63
+   },
+   "Bellecombe-Jacob": {
+    "n": 1343,
+    "mae": 0.804,
+    "biais": -0.66,
+    "rmse": 1.023
+   },
+   "Plaine des Cafres": {
+    "n": 1438,
+    "mae": 0.388,
+    "biais": -0.024,
+    "rmse": 0.507
+   },
+   "Cilaos": {
+    "n": 1395,
+    "mae": 0.872,
+    "biais": 0.831,
+    "rmse": 0.966
    }
   }
  },
  "coefficients": {
   "A_temp": [
-   -0.42477,
-   1.14164,
-   -0.28009,
-   -0.38051,
-   -0.03025
+   0.0665,
+   0.97175,
+   -0.22213,
+   -0.25138,
+   -0.04535
   ],
   "B_best_match": [
-   0.81664,
-   0.80992,
-   -0.21126,
-   0.15208,
-   0.03301
+   0.59873,
+   0.8362,
+   0.0404,
+   0.12827,
+   -0.00922
   ],
   "B_ensemble": [
-   0.20522,
-   0.94975,
-   -0.10587,
-   0.13842,
-   0.01188
+   0.03497,
+   0.95998,
+   0.15915,
+   0.12035,
+   -0.01927
   ],
   "B_gfs_global": [
-   1.51593,
-   0.58541,
-   -0.24872,
-   0.39438,
-   -0.01243
+   1.45088,
+   0.58376,
+   -0.06106,
+   0.37924,
+   -0.05295
   ],
   "B_icon_global": [
-   1.49452,
-   0.6559,
-   -0.40975,
-   0.41549,
-   -0.03223
+   1.06152,
+   0.7213,
+   -0.04383,
+   0.35413,
+   -0.06836
   ],
   "B_meteofrance_arpege_world": [
-   1.80007,
-   0.4991,
-   -0.31059,
-   0.54439,
-   -0.01587
+   1.65183,
+   0.5078,
+   -0.05571,
+   0.5046,
+   -0.05369
   ],
   "B_om": [
-   0.81664,
-   0.80992,
-   -0.21126,
-   0.15208,
-   0.03301
+   0.59873,
+   0.8362,
+   0.0404,
+   0.12827,
+   -0.00922
   ],
   "B_ukmo_global_deterministic_10km": [
-   2.73434,
-   0.34664,
-   -0.59691,
-   0.71424,
-   0.01035
+   1.36272,
+   0.61897,
+   -0.03386,
+   0.52926,
+   -0.01713
   ],
   "C_best_match": [
-   -0.0065,
-   0.97987,
-   0.00876,
-   -0.18886,
-   0.03077
+   -0.23598,
+   1.01003,
+   0.2224,
+   -0.21989,
+   0.00117
   ],
   "C_ensemble": [
-   -0.67445,
-   1.11477,
-   0.17202,
-   -0.21905,
-   0.01424
+   -0.88616,
+   1.14089,
+   0.3746,
+   -0.24632,
+   -0.00438
   ],
   "C_gfs_global": [
-   0.71493,
-   0.7235,
-   0.01794,
-   0.13198,
-   -0.00488
+   0.58717,
+   0.74567,
+   0.16529,
+   0.10673,
+   -0.03397
   ],
   "C_icon_global": [
-   0.66464,
-   0.83382,
-   -0.15666,
-   0.13313,
-   -0.02498
+   0.10142,
+   0.93396,
+   0.16893,
+   0.03472,
+   -0.05208
   ],
   "C_mediane": [
-   -0.4096,
-   1.05893,
-   0.102,
-   -0.1863,
-   0.01947
+   -0.63818,
+   1.0885,
+   0.31664,
+   -0.20966,
+   -0.00476
   ],
   "C_meteofrance_arpege_world": [
-   1.21827,
-   0.63028,
-   -0.19264,
-   0.29794,
-   -0.0131
+   0.97201,
+   0.66346,
+   0.03637,
+   0.2318,
+   -0.03685
   ],
   "C_om_rad_hum_vent": [
-   -0.0065,
-   0.97987,
-   0.00876,
-   -0.18886,
-   0.03077
+   -0.23598,
+   1.01003,
+   0.2224,
+   -0.21989,
+   0.00117
   ],
   "C_ukmo_global_deterministic_10km": [
-   2.11746,
-   0.47418,
-   -0.43721,
-   0.51859,
-   0.00593
+   0.72527,
+   0.7394,
+   0.1223,
+   0.27451,
+   -0.01715
   ],
   "D_om_rad": [
-   -0.46774,
-   1.0951,
-   -0.08563,
-   -0.30898,
-   -0.02403
+   -0.41167,
+   1.0524,
+   0.04727,
+   -0.25439,
+   -0.04244
   ],
   "E_om_rad_hum": [
-   0.00615,
-   0.95686,
-   0.0356,
-   -0.1321,
-   0.03391
+   -0.13357,
+   0.9709,
+   0.20918,
+   -0.14266,
+   0.00281
   ],
   "G_rad_voisin": [
-   2.00236,
-   0.55316,
-   -0.33584,
-   0.44376,
-   -0.11627
+   1.49963,
+   0.62844,
+   -0.13097,
+   0.33677,
+   -0.12602
   ],
   "H_melange_temp_ens": [
-   -1.99854,
-   1.49669,
-   0.1524,
-   -0.6857,
-   0.00576
+   -1.7246,
+   1.39697,
+   0.20276,
+   -0.61748,
+   -0.0002
   ]
  },
  "correction_voisins": {
   "C_ensemble": {
-   "reglage": "L15_H300_k0.5",
+   "reglage": "L30_H300_k0.75",
    "global": {
-    "n": 12904,
-    "mae": 0.589,
-    "biais": 0.028,
-    "rmse": 0.767
+    "n": 17118,
+    "mae": 0.534,
+    "biais": -0.016,
+    "rmse": 0.693
    },
    "par_station": {
-    "Bellevue Bras-Panon": 0.741,
-    "Pont-Mathurin": 0.52,
-    "Plaine des Palmistes": 0.407,
-    "Le Port": 0.658,
-    "Saint-Benoit": 0.374,
-    "Colimacons": 0.525,
-    "Petite-France": 0.641,
-    "Piton-Maido": 1.034,
-    "Pointe des Trois-Bassins": 0.429
+    "Bellevue Bras-Panon": 0.705,
+    "Pont-Mathurin": 0.579,
+    "Plaine des Palmistes": 0.414,
+    "Le Port": 0.78,
+    "Saint-Benoit": 0.334,
+    "Colimacons": 0.5,
+    "Petite-France": 0.667,
+    "Piton-Maido": 0.56,
+    "Gros Piton Sainte-Rose": 0.387,
+    "Bellecombe-Jacob": 0.61,
+    "Plaine des Cafres": 0.45,
+    "Cilaos": 0.418
    },
    "tous": {
-    "L8_H300_k0.5": 0.594,
-    "L8_H300_k0.75": 0.609,
-    "L8_H300_k1.0": 0.645,
-    "L8_H700_k0.5": 0.616,
-    "L8_H700_k0.75": 0.636,
-    "L8_H700_k1.0": 0.673,
-    "L8_H2000_k0.5": 0.63,
-    "L8_H2000_k0.75": 0.655,
-    "L8_H2000_k1.0": 0.695,
-    "L15_H300_k0.5": 0.589,
-    "L15_H300_k0.75": 0.594,
-    "L15_H300_k1.0": 0.615,
-    "L15_H700_k0.5": 0.605,
-    "L15_H700_k0.75": 0.613,
-    "L15_H700_k1.0": 0.634,
-    "L15_H2000_k0.5": 0.617,
-    "L15_H2000_k0.75": 0.629,
-    "L15_H2000_k1.0": 0.653,
-    "L30_H300_k0.5": 0.592,
-    "L30_H300_k0.75": 0.596,
-    "L30_H300_k1.0": 0.615,
-    "L30_H700_k0.5": 0.601,
-    "L30_H700_k0.75": 0.603,
-    "L30_H700_k1.0": 0.617,
-    "L30_H2000_k0.5": 0.612,
-    "L30_H2000_k0.75": 0.617,
-    "L30_H2000_k1.0": 0.632
+    "L8_H300_k0.5": 0.569,
+    "L8_H300_k0.75": 0.566,
+    "L8_H300_k1.0": 0.579,
+    "L8_H700_k0.5": 0.592,
+    "L8_H700_k0.75": 0.598,
+    "L8_H700_k1.0": 0.617,
+    "L8_H2000_k0.5": 0.606,
+    "L8_H2000_k0.75": 0.617,
+    "L8_H2000_k1.0": 0.639,
+    "L15_H300_k0.5": 0.553,
+    "L15_H300_k0.75": 0.54,
+    "L15_H300_k1.0": 0.542,
+    "L15_H700_k0.5": 0.581,
+    "L15_H700_k0.75": 0.578,
+    "L15_H700_k1.0": 0.586,
+    "L15_H2000_k0.5": 0.599,
+    "L15_H2000_k0.75": 0.602,
+    "L15_H2000_k1.0": 0.615,
+    "L30_H300_k0.5": 0.549,
+    "L30_H300_k0.75": 0.534,
+    "L30_H300_k1.0": 0.535,
+    "L30_H700_k0.5": 0.576,
+    "L30_H700_k0.75": 0.568,
+    "L30_H700_k1.0": 0.571,
+    "L30_H2000_k0.5": 0.595,
+    "L30_H2000_k0.75": 0.595,
+    "L30_H2000_k1.0": 0.603
    }
   },
   "C_best_match": {
-   "reglage": "L15_H300_k0.5",
+   "reglage": "L30_H300_k0.75",
    "global": {
-    "n": 15784,
-    "mae": 0.616,
-    "biais": -0.012,
-    "rmse": 0.801
+    "n": 20943,
+    "mae": 0.563,
+    "biais": -0.04,
+    "rmse": 0.732
    },
    "par_station": {
-    "Bellevue Bras-Panon": 0.728,
-    "Pont-Mathurin": 0.528,
-    "Plaine des Palmistes": 0.436,
-    "Le Port": 0.919,
-    "Saint-Benoit": 0.402,
-    "Colimacons": 0.499,
-    "Petite-France": 0.608,
-    "Piton-Maido": 1.015,
-    "Pointe des Trois-Bassins": 0.431
+    "Bellevue Bras-Panon": 0.707,
+    "Pont-Mathurin": 0.617,
+    "Plaine des Palmistes": 0.452,
+    "Le Port": 1.055,
+    "Saint-Benoit": 0.356,
+    "Colimacons": 0.471,
+    "Petite-France": 0.602,
+    "Piton-Maido": 0.561,
+    "Gros Piton Sainte-Rose": 0.41,
+    "Bellecombe-Jacob": 0.65,
+    "Plaine des Cafres": 0.449,
+    "Cilaos": 0.423
    },
    "tous": {
-    "L8_H300_k0.5": 0.618,
-    "L8_H300_k0.75": 0.63,
-    "L8_H300_k1.0": 0.664,
-    "L8_H700_k0.5": 0.638,
-    "L8_H700_k0.75": 0.655,
-    "L8_H700_k1.0": 0.687,
-    "L8_H2000_k0.5": 0.652,
-    "L8_H2000_k0.75": 0.674,
-    "L8_H2000_k1.0": 0.71,
-    "L15_H300_k0.5": 0.616,
-    "L15_H300_k0.75": 0.62,
-    "L15_H300_k1.0": 0.642,
-    "L15_H700_k0.5": 0.63,
-    "L15_H700_k0.75": 0.636,
-    "L15_H700_k1.0": 0.655,
-    "L15_H2000_k0.5": 0.643,
-    "L15_H2000_k0.75": 0.653,
-    "L15_H2000_k1.0": 0.675,
-    "L30_H300_k0.5": 0.621,
-    "L30_H300_k0.75": 0.626,
-    "L30_H300_k1.0": 0.647,
-    "L30_H700_k0.5": 0.629,
-    "L30_H700_k0.75": 0.631,
-    "L30_H700_k1.0": 0.643,
-    "L30_H2000_k0.5": 0.64,
-    "L30_H2000_k0.75": 0.644,
-    "L30_H2000_k1.0": 0.659
+    "L8_H300_k0.5": 0.598,
+    "L8_H300_k0.75": 0.591,
+    "L8_H300_k1.0": 0.601,
+    "L8_H700_k0.5": 0.619,
+    "L8_H700_k0.75": 0.621,
+    "L8_H700_k1.0": 0.638,
+    "L8_H2000_k0.5": 0.633,
+    "L8_H2000_k0.75": 0.641,
+    "L8_H2000_k1.0": 0.662,
+    "L15_H300_k0.5": 0.584,
+    "L15_H300_k0.75": 0.567,
+    "L15_H300_k1.0": 0.567,
+    "L15_H700_k0.5": 0.61,
+    "L15_H700_k0.75": 0.604,
+    "L15_H700_k1.0": 0.609,
+    "L15_H2000_k0.5": 0.627,
+    "L15_H2000_k0.75": 0.628,
+    "L15_H2000_k1.0": 0.64,
+    "L30_H300_k0.5": 0.58,
+    "L30_H300_k0.75": 0.563,
+    "L30_H300_k1.0": 0.563,
+    "L30_H700_k0.5": 0.607,
+    "L30_H700_k0.75": 0.596,
+    "L30_H700_k1.0": 0.597,
+    "L30_H2000_k0.5": 0.625,
+    "L30_H2000_k0.75": 0.623,
+    "L30_H2000_k1.0": 0.631
    }
   },
   "B_ensemble": {
-   "reglage": "L15_H300_k0.5",
+   "reglage": "L30_H300_k0.75",
    "global": {
-    "n": 12904,
-    "mae": 0.627,
-    "biais": -0.027,
-    "rmse": 0.816
+    "n": 17118,
+    "mae": 0.585,
+    "biais": -0.05,
+    "rmse": 0.76
    },
    "par_station": {
-    "Bellevue Bras-Panon": 0.658,
-    "Pont-Mathurin": 0.529,
-    "Plaine des Palmistes": 0.436,
-    "Le Port": 0.727,
-    "Saint-Benoit": 0.385,
-    "Colimacons": 0.551,
-    "Petite-France": 0.791,
-    "Piton-Maido": 1.084,
-    "Pointe des Trois-Bassins": 0.516
+    "Bellevue Bras-Panon": 0.666,
+    "Pont-Mathurin": 0.587,
+    "Plaine des Palmistes": 0.441,
+    "Le Port": 0.84,
+    "Saint-Benoit": 0.367,
+    "Colimacons": 0.539,
+    "Petite-France": 0.844,
+    "Piton-Maido": 0.54,
+    "Gros Piton Sainte-Rose": 0.488,
+    "Bellecombe-Jacob": 0.754,
+    "Plaine des Cafres": 0.434,
+    "Cilaos": 0.516
    },
    "tous": {
-    "L8_H300_k0.5": 0.632,
-    "L8_H300_k0.75": 0.642,
-    "L8_H300_k1.0": 0.674,
-    "L8_H700_k0.5": 0.672,
-    "L8_H700_k0.75": 0.692,
-    "L8_H700_k1.0": 0.726,
-    "L8_H2000_k0.5": 0.696,
-    "L8_H2000_k0.75": 0.725,
-    "L8_H2000_k1.0": 0.767,
-    "L15_H300_k0.5": 0.627,
-    "L15_H300_k0.75": 0.629,
-    "L15_H300_k1.0": 0.649,
-    "L15_H700_k0.5": 0.656,
-    "L15_H700_k0.75": 0.662,
-    "L15_H700_k1.0": 0.681,
-    "L15_H2000_k0.5": 0.677,
-    "L15_H2000_k0.75": 0.692,
-    "L15_H2000_k1.0": 0.717,
-    "L30_H300_k0.5": 0.633,
-    "L30_H300_k0.75": 0.637,
-    "L30_H300_k1.0": 0.657,
-    "L30_H700_k0.5": 0.65,
-    "L30_H700_k0.75": 0.652,
-    "L30_H700_k1.0": 0.664,
-    "L30_H2000_k0.5": 0.668,
-    "L30_H2000_k0.75": 0.676,
-    "L30_H2000_k1.0": 0.692
+    "L8_H300_k0.5": 0.623,
+    "L8_H300_k0.75": 0.622,
+    "L8_H300_k1.0": 0.637,
+    "L8_H700_k0.5": 0.651,
+    "L8_H700_k0.75": 0.662,
+    "L8_H700_k1.0": 0.685,
+    "L8_H2000_k0.5": 0.662,
+    "L8_H2000_k0.75": 0.676,
+    "L8_H2000_k1.0": 0.701,
+    "L15_H300_k0.5": 0.603,
+    "L15_H300_k0.75": 0.591,
+    "L15_H300_k1.0": 0.594,
+    "L15_H700_k0.5": 0.637,
+    "L15_H700_k0.75": 0.636,
+    "L15_H700_k1.0": 0.645,
+    "L15_H2000_k0.5": 0.653,
+    "L15_H2000_k0.75": 0.659,
+    "L15_H2000_k1.0": 0.673,
+    "L30_H300_k0.5": 0.597,
+    "L30_H300_k0.75": 0.585,
+    "L30_H300_k1.0": 0.588,
+    "L30_H700_k0.5": 0.629,
+    "L30_H700_k0.75": 0.623,
+    "L30_H700_k1.0": 0.626,
+    "L30_H2000_k0.5": 0.648,
+    "L30_H2000_k0.75": 0.65,
+    "L30_H2000_k1.0": 0.658
    }
   },
   "C_om_rad_hum_vent": {
-   "reglage": "L15_H300_k0.5",
+   "reglage": "L30_H300_k0.75",
    "global": {
-    "n": 15784,
-    "mae": 0.616,
-    "biais": -0.012,
-    "rmse": 0.801
+    "n": 20943,
+    "mae": 0.563,
+    "biais": -0.04,
+    "rmse": 0.732
    },
    "par_station": {
-    "Bellevue Bras-Panon": 0.728,
-    "Pont-Mathurin": 0.528,
-    "Plaine des Palmistes": 0.436,
-    "Le Port": 0.919,
-    "Saint-Benoit": 0.402,
-    "Colimacons": 0.499,
-    "Petite-France": 0.608,
-    "Piton-Maido": 1.015,
-    "Pointe des Trois-Bassins": 0.431
+    "Bellevue Bras-Panon": 0.707,
+    "Pont-Mathurin": 0.617,
+    "Plaine des Palmistes": 0.452,
+    "Le Port": 1.055,
+    "Saint-Benoit": 0.356,
+    "Colimacons": 0.471,
+    "Petite-France": 0.602,
+    "Piton-Maido": 0.561,
+    "Gros Piton Sainte-Rose": 0.41,
+    "Bellecombe-Jacob": 0.65,
+    "Plaine des Cafres": 0.449,
+    "Cilaos": 0.423
    },
    "tous": {
-    "L8_H300_k0.5": 0.618,
-    "L8_H300_k0.75": 0.63,
-    "L8_H300_k1.0": 0.664,
-    "L8_H700_k0.5": 0.638,
-    "L8_H700_k0.75": 0.655,
-    "L8_H700_k1.0": 0.687,
-    "L8_H2000_k0.5": 0.652,
-    "L8_H2000_k0.75": 0.674,
-    "L8_H2000_k1.0": 0.71,
-    "L15_H300_k0.5": 0.616,
-    "L15_H300_k0.75": 0.62,
-    "L15_H300_k1.0": 0.642,
-    "L15_H700_k0.5": 0.63,
-    "L15_H700_k0.75": 0.636,
-    "L15_H700_k1.0": 0.655,
-    "L15_H2000_k0.5": 0.643,
-    "L15_H2000_k0.75": 0.653,
-    "L15_H2000_k1.0": 0.675,
-    "L30_H300_k0.5": 0.621,
-    "L30_H300_k0.75": 0.626,
-    "L30_H300_k1.0": 0.647,
-    "L30_H700_k0.5": 0.629,
-    "L30_H700_k0.75": 0.631,
-    "L30_H700_k1.0": 0.643,
-    "L30_H2000_k0.5": 0.64,
-    "L30_H2000_k0.75": 0.644,
-    "L30_H2000_k1.0": 0.659
+    "L8_H300_k0.5": 0.598,
+    "L8_H300_k0.75": 0.591,
+    "L8_H300_k1.0": 0.601,
+    "L8_H700_k0.5": 0.619,
+    "L8_H700_k0.75": 0.621,
+    "L8_H700_k1.0": 0.638,
+    "L8_H2000_k0.5": 0.633,
+    "L8_H2000_k0.75": 0.641,
+    "L8_H2000_k1.0": 0.662,
+    "L15_H300_k0.5": 0.584,
+    "L15_H300_k0.75": 0.567,
+    "L15_H300_k1.0": 0.567,
+    "L15_H700_k0.5": 0.61,
+    "L15_H700_k0.75": 0.604,
+    "L15_H700_k1.0": 0.609,
+    "L15_H2000_k0.5": 0.627,
+    "L15_H2000_k0.75": 0.628,
+    "L15_H2000_k1.0": 0.64,
+    "L30_H300_k0.5": 0.58,
+    "L30_H300_k0.75": 0.563,
+    "L30_H300_k1.0": 0.563,
+    "L30_H700_k0.5": 0.607,
+    "L30_H700_k0.75": 0.596,
+    "L30_H700_k1.0": 0.597,
+    "L30_H2000_k0.5": 0.625,
+    "L30_H2000_k0.75": 0.623,
+    "L30_H2000_k1.0": 0.631
    }
   }
  },
  "alignement_jours": {
   "-1": {
-   "n": 15726,
-   "mae": 0.862,
-   "biais": -0.037,
-   "rmse": 1.104
+   "n": 20845,
+   "mae": 0.864,
+   "biais": -0.106,
+   "rmse": 1.118
   },
   "0": {
-   "n": 15784,
-   "mae": 0.709,
-   "biais": -0.038,
-   "rmse": 0.908
+   "n": 20943,
+   "mae": 0.698,
+   "biais": -0.107,
+   "rmse": 0.913
   },
   "1": {
-   "n": 15726,
-   "mae": 0.86,
-   "biais": -0.04,
-   "rmse": 1.095
+   "n": 20845,
+   "mae": 0.862,
+   "biais": -0.108,
+   "rmse": 1.11
   }
  },
- "genere_le": "2026-11-28T03:50+00:00"
+ "genere_le": "2026-12-02T23:02+00:00"
 }
